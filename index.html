@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#08352a">
+<title>الماتشات</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="./styles.css?v=bf95c09f7987__V__">
+</head>
+<body>
+<header class="top">
+  <div class="pitch" aria-hidden="true"></div>
+  <div class="top-row">
+    <div class="brand">
+      <span class="ball" aria-hidden="true"></span>
+      <h1>الماتشات</h1>
+    </div>
+    <button id="refresh" class="refresh" type="button" aria-label="تحديث">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 5V2L8 6l4 4V7a5 5 0 1 1-5 5H5a7 7 0 1 0 7-7z"/></svg>
+    </button>
+  </div>
+  <p class="today" id="today">…</p>
+  <div class="filters" role="tablist" aria-label="تصفية">
+    <button class="chip is-on" data-filter="all" role="tab" aria-selected="true">الكل</button>
+    <button class="chip" data-filter="local" role="tab" aria-selected="false">المحلية</button>
+    <button class="chip" data-filter="world" role="tab" aria-selected="false">العالمية</button>
+  </div>
+</header>
+
+<div id="notice" class="notice" hidden></div>
+
+<main id="list" aria-live="polite"></main>
+
+<footer class="foot">
+  <p id="stamp">…</p>
+  <p class="credit">البيانات من <a href="https://sportstatsapi.com" target="_blank" rel="noopener">SportStatsAPI</a> و ESPN · التوقيت بتوقيت القاهرة</p>
+</footer>
+
+<script src="./app.js?v=bf95c09f7987__V__"></script>
+</body>
+</html>

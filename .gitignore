@@ -1,0 +1,12 @@
+android/.gradle/
+android/app/build/
+android/app/src/main/assets/www/
+android/local.properties
+__pycache__/
+*.pyc
+*.apk
+*.aab
+*.jks
+*.keystore
+shot*.png
+.DS_Store
