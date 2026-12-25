@@ -37,6 +37,17 @@ LEAGUES = {
     3922:  ("مباراة دولية", "intl"),
     2395:  ("دوري الأمم الأوروبية", "intl"),
 }
+# who holds the MENA rights for 2026-27, checked on the rights holders' own pages:
+# beIN SPORTS (Premier League to 2028, LaLiga, Ligue 1, UEFA club competitions to 2027),
+# STARZPLAY (Serie A), ON Sports (Egyptian Premier League). Anything not verified stays blank.
+CHANNELS = {
+    "الدوري الإنجليزي": "beIN",
+    "الدوري الإسباني": "beIN",
+    "الدوري الفرنسي": "beIN",
+    "دوري أبطال أوروبا": "beIN",
+    "الدوري الإيطالي": "STARZPLAY",
+    "الدوري المصري": "أون سبورت",
+}
 EGYPT_CLUBS = {
     "al ahly", "zamalek", "pyramids", "pyramids fc", "al masry", "ismaily", "enppi",
     "ceramica cleopatra", "national bank egypt", "el gouna", "wadi degla",
@@ -225,6 +236,7 @@ def main():
             m["local"] = False
         # sportstatsapi is up to 15 minutes behind; ESPN is live
         m["delay"] = 15 if m["src"] == "ssa" else 0
+        m["channel"] = CHANNELS.get(m["league"])
 
     matches.sort(key=lambda m: (m.get("kickoff") or "", m.get("id") or ""))
     payload = {

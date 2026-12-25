@@ -74,7 +74,7 @@
         const aCls = hasScore && as > hs ? ' win' : hasScore && as < hs ? ' lose' : '';
         const delayNote = m.state === 'in' && m.delay ? '<div class="footnote">النتيجة متأخرة حوالي ' + m.delay + ' دقيقة</div>' : '';
         out.push('<article class="match' + (st.cls === 'live' ? ' live' : '') + '" data-id="' + esc(m.id) + '">' +
-          '<div class="m-top"><span class="comp">' + esc(m.league) + '</span>' +
+          '<div class="m-top"><span class="comp">' + esc(m.league) + (m.channel ? '<span class="chan">' + esc(m.channel) + '</span>' : '') + '</span>' +
           '<span class="when ' + st.cls + '">' + (st.cls === 'live' ? '<i class="pulse"></i>' : '') + esc(st.text) + '</span></div>' +
           '<div class="team' + hCls + '"><span class="badge" style="background:hsl(' + hue(m.home.name) + ' 42% 38%)">' + esc(initials(m.home)) + '</span><span class="name">' + esc(m.home.ar || m.home.name) + '</span><span class="sc">' + (hasScore ? hs : '') + '</span></div>' +
           '<div class="team' + aCls + '"><span class="badge" style="background:hsl(' + hue(m.away.name) + ' 42% 38%)">' + esc(initials(m.away)) + '</span><span class="name">' + esc(m.away.ar || m.away.name) + '</span><span class="sc">' + (hasScore ? as : '') + '</span></div>' +

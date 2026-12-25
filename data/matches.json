@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-25T08:40:29.566464Z",
+"generated_at": "2026-12-25T08:42:35.368649Z",
 "window": {
 "from": "2026-12-24",
 "to": "2027-01-04"
@@ -29,7 +29,8 @@
 "status_text": "FT",
 "minute": null,
 "local": true,
-"delay": 15
+"delay": 15,
+"channel": "أون سبورت"
 },
 {
 "id": "sm9qjd",
@@ -54,7 +55,8 @@
 "status_text": "FT",
 "minute": null,
 "local": true,
-"delay": 15
+"delay": 15,
+"channel": "أون سبورت"
 },
 {
 "id": "sm9qje",
@@ -79,7 +81,8 @@
 "status_text": "FT",
 "minute": null,
 "local": true,
-"delay": 15
+"delay": 15,
+"channel": "أون سبورت"
 },
 {
 "id": "e401878737",
@@ -104,7 +107,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401878731",
@@ -129,7 +133,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401878734",
@@ -154,7 +159,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401879196",
@@ -179,7 +185,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401879197",
@@ -204,7 +211,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401878733",
@@ -229,7 +237,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401878732",
@@ -254,7 +263,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401878736",
@@ -279,7 +289,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "sm9qjg",
@@ -304,7 +315,8 @@
 "status_text": "NS",
 "minute": null,
 "local": true,
-"delay": 15
+"delay": 15,
+"channel": "أون سبورت"
 },
 {
 "id": "e401931475",
@@ -329,7 +341,8 @@
 "status_text": "Canceled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": null
 },
 {
 "id": "e401879195",
@@ -354,7 +367,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "sm9qjk",
@@ -379,7 +393,8 @@
 "status_text": "NS",
 "minute": null,
 "local": true,
-"delay": 15
+"delay": 15,
+"channel": "أون سبورت"
 },
 {
 "id": "e401878735",
@@ -404,7 +419,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "sm9qjf",
@@ -429,7 +445,8 @@
 "status_text": "NS",
 "minute": null,
 "local": true,
-"delay": 15
+"delay": 15,
+"channel": "أون سبورت"
 },
 {
 "id": "sm9qji",
@@ -454,7 +471,8 @@
 "status_text": "NS",
 "minute": null,
 "local": true,
-"delay": 15
+"delay": 15,
+"channel": "أون سبورت"
 },
 {
 "id": "sm9qjl",
@@ -479,7 +497,8 @@
 "status_text": "NS",
 "minute": null,
 "local": true,
-"delay": 15
+"delay": 15,
+"channel": "أون سبورت"
 },
 {
 "id": "sm9qjn",
@@ -504,7 +523,8 @@
 "status_text": "NS",
 "minute": null,
 "local": true,
-"delay": 15
+"delay": 15,
+"channel": "أون سبورت"
 },
 {
 "id": "e401879186",
@@ -529,7 +549,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401879190",
@@ -554,7 +575,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401879192",
@@ -579,7 +601,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401878730",
@@ -604,7 +627,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401879187",
@@ -629,7 +653,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401879188",
@@ -654,7 +679,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401879191",
@@ -679,7 +705,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401879193",
@@ -704,7 +731,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401879189",
@@ -729,7 +757,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401879194",
@@ -754,7 +783,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401879182",
@@ -779,7 +809,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401875057",
@@ -804,7 +835,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "STARZPLAY"
 },
 {
 "id": "e401878728",
@@ -829,7 +861,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401882750",
@@ -854,7 +887,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401875014",
@@ -879,7 +913,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "STARZPLAY"
 },
 {
 "id": "e401875042",
@@ -904,7 +939,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "STARZPLAY"
 },
 {
 "id": "e401879178",
@@ -929,7 +965,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401879179",
@@ -954,7 +991,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401879181",
@@ -979,7 +1017,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401879184",
@@ -1004,7 +1043,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401879185",
@@ -1029,7 +1069,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401931515",
@@ -1054,7 +1095,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": null
 },
 {
 "id": "e401882753",
@@ -1079,7 +1121,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401876367",
@@ -1104,7 +1147,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401875076",
@@ -1129,7 +1173,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "STARZPLAY"
 },
 {
 "id": "e401878729",
@@ -1154,7 +1199,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401882748",
@@ -1179,7 +1225,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401874986",
@@ -1204,7 +1251,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "STARZPLAY"
 },
 {
 "id": "e401876360",
@@ -1229,7 +1277,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401876361",
@@ -1254,7 +1303,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401876363",
@@ -1279,7 +1329,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401876364",
@@ -1304,7 +1355,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401882754",
@@ -1329,7 +1381,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401874793",
@@ -1354,7 +1407,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "STARZPLAY"
 },
 {
 "id": "e401882747",
@@ -1379,7 +1433,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401874770",
@@ -1404,7 +1459,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "STARZPLAY"
 },
 {
 "id": "e401874830",
@@ -1429,7 +1485,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "STARZPLAY"
 },
 {
 "id": "e401876366",
@@ -1454,7 +1511,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401879183",
@@ -1479,7 +1537,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401882749",
@@ -1504,7 +1563,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401876362",
@@ -1529,7 +1589,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401876365",
@@ -1554,7 +1615,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401879180",
@@ -1579,7 +1641,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401875020",
@@ -1604,7 +1667,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "STARZPLAY"
 },
 {
 "id": "e401882751",
@@ -1629,7 +1693,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401882752",
@@ -1654,7 +1719,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401875000",
@@ -1679,7 +1745,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "STARZPLAY"
 },
 {
 "id": "e401876359",
@@ -1704,7 +1771,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401882755",
@@ -1729,7 +1797,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 },
 {
 "id": "e401882756",
@@ -1754,7 +1823,8 @@
 "status_text": "Scheduled",
 "minute": "0",
 "local": false,
-"delay": 0
+"delay": 0,
+"channel": "beIN"
 }
 ]
 }
