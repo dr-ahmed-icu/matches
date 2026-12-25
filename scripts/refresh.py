@@ -250,10 +250,11 @@ def main():
         m["channel"] = CHANNELS.get(m["league"])
 
     matches.sort(key=lambda m: (m.get("kickoff") or "", m.get("id") or ""))
+    first_day = (matches[0]["kickoff"][:10] if matches else today.isoformat())
+    last_day = (matches[-1]["kickoff"][:10] if matches else today.isoformat())
     payload = {
         "generated_at": now.isoformat().replace("+00:00", "Z"),
-        "window": {"from": (today - datetime.timedelta(days=back)).isoformat(),
-                   "to": (today + datetime.timedelta(days=ahead)).isoformat()},
+        "window": {"from": first_day, "to": last_day},
         "count": len(matches),
         "matches": matches,
     }
