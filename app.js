@@ -134,7 +134,7 @@
     const live = state.data.matches.filter((m) => m.state === 'in' && m.src === 'espn' && ESPN_SLUG[m.league_id]);
     if (!live.length) { state.liveStale = false; setNotice(); return; }
     const slugs = [...new Set(live.map((m) => ESPN_SLUG[m.league_id]))];
-    const days = [cairo(new Date(Date.now() - 864e5)).replace(/-/g, ''), cairo(new Date()).replace(/-/g, '')];
+    const days = [cairo(new Date(Date.now() - 864e5)).replace(/-/g, ''), cairo(new Date()).replace(/-/g, ''), cairo(new Date(Date.now() + 864e5)).replace(/-/g, '')];
     let ok = false;
     for (const slug of slugs) {
       for (const d of days) {

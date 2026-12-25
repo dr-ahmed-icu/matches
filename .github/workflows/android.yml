@@ -11,6 +11,10 @@ on:
     paths:
       - 'android/**'
       - '.github/workflows/android.yml'
+  # a weekly rebuild keeps the fixtures bundled in the APK reasonably fresh for a
+  # first launch with no network
+  schedule:
+    - cron: '0 6 * * 1'
   workflow_dispatch:
 
 permissions:
