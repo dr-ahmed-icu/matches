@@ -122,12 +122,19 @@ def espn_day(day):
 
 
 def ssa_egypt(date_from, date_to):
+    """Egyptian Premier League fixtures. Never fatal: from 1 Jan the free plan only
+    allows 3 days either side, and a refusal must not take the European half down
+    with it."""
     key = os.environ.get("SPORTSTATS_KEY", "").strip()
     if not key:
         return None
     url = ("https://api.sportstatsapi.com/api/v1/soccer/matches?league_id=l2q"
            f"&date_from={date_from}&date_to={date_to}&limit=100")
-    d = get(url, {"Authorization": "Bearer " + key})
+    try:
+        d = get(url, {"Authorization": "Bearer " + key})
+    except SystemExit as e:
+        print(f"warn: sportstatsapi: {e}", file=sys.stderr)
+        return None
     out = []
     for m in d.get("data", []):
         st = (m.get("status") or "").upper()
@@ -180,7 +187,10 @@ def main():
     matches = []
     for i in range(-back, ahead + 1):
         day = today + datetime.timedelta(days=i)
-        matches.extend(espn_day(day))
+        try:
+            matches.extend(espn_day(day))
+        except SystemExit as e:
+            print(f"warn: espn {day}: {e}", file=sys.stderr)
 
     # Egyptian league: only inside the window, and in live mode only when a match
     # from yesterday or today is (or should be) under way.
@@ -204,6 +214,7 @@ def main():
                 want_egypt = True
                 break
     if want_egypt:
+        # stay inside the free plan's window so the call never fails outright
         got = ssa_egypt(today - datetime.timedelta(days=1), today + datetime.timedelta(days=3))
         if got:
             matches.extend(got)
