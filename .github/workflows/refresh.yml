@@ -48,3 +48,5 @@ jobs:
           git add data/matches.json
           git commit -m "data: refresh $(date -u +%FT%TZ)"
           git push
+
+# (touch: re-register the schedule with the scheduler)
