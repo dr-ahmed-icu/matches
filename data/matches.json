@@ -1,37 +1,11 @@
 {
-"generated_at": "2026-12-25T20:22:49.090131Z",
+"generated_at": "2026-12-25T21:06:31.102648Z",
 "window": {
 "from": "2026-12-24",
 "to": "2027-01-04"
 },
-"count": 70,
+"count": 69,
 "matches": [
-{
-"id": "sm9qjc",
-"src": "ssa",
-"league": "الدوري المصري",
-"group": "local",
-"league_id": "l2q",
-"home": {
-"name": "Al Ittihad",
-"abbr": "",
-"score": 2,
-"ar": "الاتحاد السكندري"
-},
-"away": {
-"name": "ZED",
-"abbr": "",
-"score": 0,
-"ar": "زد"
-},
-"kickoff": "2026-12-24T15:00:00Z",
-"state": "post",
-"status_text": "FT",
-"minute": null,
-"local": true,
-"delay": 15,
-"channel": "أون سبورت"
-},
 {
 "id": "sm9qjd",
 "src": "ssa",
