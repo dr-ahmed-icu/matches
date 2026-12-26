@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-26T18:38:08.468894Z",
+"generated_at": "2026-12-26T19:18:52.963653Z",
 "window": {
 "from": "2026-12-26",
 "to": "2027-01-05"
@@ -145,7 +145,7 @@
 "home": {
 "name": "Hull City",
 "abbr": "HUL",
-"score": "0",
+"score": "1",
 "ar": "هال سيتي"
 },
 "away": {
@@ -156,8 +156,8 @@
 },
 "kickoff": "2026-12-26T17:30Z",
 "state": "in",
-"status_text": "50'",
-"minute": "50",
+"status_text": "90'+1'",
+"minute": "90'+1",
 "local": false,
 "delay": 0,
 "channel": "beIN"
