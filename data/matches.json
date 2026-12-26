@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-26T12:52:27.152900Z",
+"generated_at": "2026-12-26T13:40:24.638820Z",
 "window": {
 "from": "2026-12-26",
 "to": "2027-01-05"
@@ -15,7 +15,7 @@
 "home": {
 "name": "Aston Villa",
 "abbr": "AVL",
-"score": "1",
+"score": "2",
 "ar": "أستون فيلا"
 },
 "away": {
@@ -26,8 +26,8 @@
 },
 "kickoff": "2026-12-26T12:30Z",
 "state": "in",
-"status_text": "21'",
-"minute": "21",
+"status_text": "52'",
+"minute": "52",
 "local": false,
 "delay": 0,
 "channel": "beIN"
