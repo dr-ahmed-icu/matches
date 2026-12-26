@@ -1,63 +1,11 @@
 {
-"generated_at": "2026-12-25T23:39:33.850462Z",
+"generated_at": "2026-12-26T00:14:50.685062Z",
 "window": {
-"from": "2026-12-24",
+"from": "2026-12-26",
 "to": "2027-01-04"
 },
-"count": 69,
+"count": 67,
 "matches": [
-{
-"id": "sm9qjd",
-"src": "ssa",
-"league": "الدوري المصري",
-"group": "local",
-"league_id": "l2q",
-"home": {
-"name": "Ceramica Cleopatra",
-"abbr": "",
-"score": 2,
-"ar": "سيراميكا كليوباترا"
-},
-"away": {
-"name": "Al Ahly",
-"abbr": "",
-"score": 2,
-"ar": "الأهلي"
-},
-"kickoff": "2026-12-24T18:00:00Z",
-"state": "post",
-"status_text": "FT",
-"minute": null,
-"local": true,
-"delay": 15,
-"channel": "أون سبورت"
-},
-{
-"id": "sm9qje",
-"src": "ssa",
-"league": "الدوري المصري",
-"group": "local",
-"league_id": "l2q",
-"home": {
-"name": "Petrojet",
-"abbr": "",
-"score": 0,
-"ar": "بتروجت"
-},
-"away": {
-"name": "Modern Sport",
-"abbr": "",
-"score": 1,
-"ar": "مودرن سبورت"
-},
-"kickoff": "2026-12-24T18:00:00Z",
-"state": "post",
-"status_text": "FT",
-"minute": null,
-"local": true,
-"delay": 15,
-"channel": "أون سبورت"
-},
 {
 "id": "e401878737",
 "src": "espn",
