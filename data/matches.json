@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-26T20:28:16.998623Z",
+"generated_at": "2026-12-26T21:04:53.852595Z",
 "window": {
 "from": "2026-12-26",
 "to": "2027-01-05"
@@ -171,19 +171,19 @@
 "home": {
 "name": "Newcastle United",
 "abbr": "NEW",
-"score": "0",
+"score": "1",
 "ar": "نيوكاسل يونايتد"
 },
 "away": {
 "name": "Manchester City",
 "abbr": "MNC",
-"score": "1",
+"score": "2",
 "ar": "مانشستر سيتي"
 },
 "kickoff": "2026-12-26T20:00Z",
 "state": "in",
-"status_text": "28'",
-"minute": "28",
+"status_text": "HT",
+"minute": "45'+4",
 "local": false,
 "delay": 0,
 "channel": "beIN"
