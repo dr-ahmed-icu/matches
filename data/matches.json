@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-26T13:40:24.638820Z",
+"generated_at": "2026-12-26T14:18:40.411218Z",
 "window": {
 "from": "2026-12-26",
 "to": "2027-01-05"
@@ -26,8 +26,8 @@
 },
 "kickoff": "2026-12-26T12:30Z",
 "state": "in",
-"status_text": "52'",
-"minute": "52",
+"status_text": "90'",
+"minute": "90",
 "local": false,
 "delay": 0,
 "channel": "beIN"
