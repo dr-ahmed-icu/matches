@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-26T19:18:52.963653Z",
+"generated_at": "2026-12-26T19:53:47.521287Z",
 "window": {
 "from": "2026-12-26",
 "to": "2027-01-05"
@@ -155,9 +155,9 @@
 "ar": "ليفربول"
 },
 "kickoff": "2026-12-26T17:30Z",
-"state": "in",
-"status_text": "90'+1'",
-"minute": "90'+1",
+"state": "post",
+"status_text": "FT",
+"minute": "90'+6",
 "local": false,
 "delay": 0,
 "channel": "beIN"
