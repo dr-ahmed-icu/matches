@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-26T19:53:47.521287Z",
+"generated_at": "2026-12-26T20:28:16.998623Z",
 "window": {
 "from": "2026-12-26",
 "to": "2027-01-05"
@@ -177,13 +177,13 @@
 "away": {
 "name": "Manchester City",
 "abbr": "MNC",
-"score": "0",
+"score": "1",
 "ar": "مانشستر سيتي"
 },
 "kickoff": "2026-12-26T20:00Z",
-"state": "pre",
-"status_text": "Scheduled",
-"minute": "0",
+"state": "in",
+"status_text": "28'",
+"minute": "28",
 "local": false,
 "delay": 0,
 "channel": "beIN"
