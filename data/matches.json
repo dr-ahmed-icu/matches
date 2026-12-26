@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-26T17:51:01.244999Z",
+"generated_at": "2026-12-26T18:33:18.904435Z",
 "window": {
 "from": "2026-12-26",
 "to": "2027-01-05"
@@ -151,13 +151,13 @@
 "away": {
 "name": "Liverpool",
 "abbr": "LIV",
-"score": "0",
+"score": "1",
 "ar": "ليفربول"
 },
 "kickoff": "2026-12-26T17:30Z",
 "state": "in",
-"status_text": "21'",
-"minute": "21",
+"status_text": "HT",
+"minute": "45'+3",
 "local": false,
 "delay": 0,
 "channel": "beIN"
