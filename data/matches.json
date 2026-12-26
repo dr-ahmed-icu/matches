@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-26T14:55:41.205234Z",
+"generated_at": "2026-12-26T15:29:10.278867Z",
 "window": {
 "from": "2026-12-26",
 "to": "2027-01-05"
@@ -41,7 +41,7 @@
 "home": {
 "name": "Tottenham Hotspur",
 "abbr": "TOT",
-"score": "0",
+"score": "1",
 "ar": "توتنهام"
 },
 "away": {
@@ -51,9 +51,9 @@
 "ar": "بورنموث"
 },
 "kickoff": "2026-12-26T15:00Z",
-"state": "pre",
-"status_text": "Scheduled",
-"minute": "0",
+"state": "in",
+"status_text": "28'",
+"minute": "28",
 "local": false,
 "delay": 0,
 "channel": "beIN"
@@ -73,13 +73,13 @@
 "away": {
 "name": "Brighton & Hove Albion",
 "abbr": "BHA",
-"score": "0",
+"score": "1",
 "ar": "برايتون"
 },
 "kickoff": "2026-12-26T15:00Z",
-"state": "pre",
-"status_text": "Scheduled",
-"minute": "0",
+"state": "in",
+"status_text": "29'",
+"minute": "29",
 "local": false,
 "delay": 0,
 "channel": "beIN"
@@ -103,9 +103,9 @@
 "ar": "برينتفورد"
 },
 "kickoff": "2026-12-26T15:00Z",
-"state": "pre",
-"status_text": "Scheduled",
-"minute": "0",
+"state": "in",
+"status_text": "29'",
+"minute": "29",
 "local": false,
 "delay": 0,
 "channel": "beIN"
@@ -129,9 +129,9 @@
 "ar": "سندرلاند"
 },
 "kickoff": "2026-12-26T15:00Z",
-"state": "pre",
-"status_text": "Scheduled",
-"minute": "0",
+"state": "in",
+"status_text": "29'",
+"minute": "29",
 "local": false,
 "delay": 0,
 "channel": "beIN"
