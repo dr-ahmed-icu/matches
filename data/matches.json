@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-26T15:29:10.278867Z",
+"generated_at": "2026-12-26T16:04:52.303367Z",
 "window": {
 "from": "2026-12-26",
 "to": "2027-01-05"
@@ -52,8 +52,8 @@
 },
 "kickoff": "2026-12-26T15:00Z",
 "state": "in",
-"status_text": "28'",
-"minute": "28",
+"status_text": "47'",
+"minute": "47",
 "local": false,
 "delay": 0,
 "channel": "beIN"
@@ -78,8 +78,8 @@
 },
 "kickoff": "2026-12-26T15:00Z",
 "state": "in",
-"status_text": "29'",
-"minute": "29",
+"status_text": "46'",
+"minute": "46",
 "local": false,
 "delay": 0,
 "channel": "beIN"
@@ -104,8 +104,8 @@
 },
 "kickoff": "2026-12-26T15:00Z",
 "state": "in",
-"status_text": "29'",
-"minute": "29",
+"status_text": "46'",
+"minute": "46",
 "local": false,
 "delay": 0,
 "channel": "beIN"
@@ -125,13 +125,13 @@
 "away": {
 "name": "Sunderland",
 "abbr": "SUN",
-"score": "0",
+"score": "1",
 "ar": "سندرلاند"
 },
 "kickoff": "2026-12-26T15:00Z",
 "state": "in",
-"status_text": "29'",
-"minute": "29",
+"status_text": "HT",
+"minute": "45'+3",
 "local": false,
 "delay": 0,
 "channel": "beIN"
