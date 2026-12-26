@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-26T16:04:52.303367Z",
+"generated_at": "2026-12-26T16:42:07.632265Z",
 "window": {
 "from": "2026-12-26",
 "to": "2027-01-05"
@@ -52,8 +52,8 @@
 },
 "kickoff": "2026-12-26T15:00Z",
 "state": "in",
-"status_text": "47'",
-"minute": "47",
+"status_text": "84'",
+"minute": "84",
 "local": false,
 "delay": 0,
 "channel": "beIN"
@@ -73,13 +73,13 @@
 "away": {
 "name": "Brighton & Hove Albion",
 "abbr": "BHA",
-"score": "1",
+"score": "3",
 "ar": "برايتون"
 },
 "kickoff": "2026-12-26T15:00Z",
 "state": "in",
-"status_text": "46'",
-"minute": "46",
+"status_text": "83'",
+"minute": "83",
 "local": false,
 "delay": 0,
 "channel": "beIN"
@@ -104,8 +104,8 @@
 },
 "kickoff": "2026-12-26T15:00Z",
 "state": "in",
-"status_text": "46'",
-"minute": "46",
+"status_text": "83'",
+"minute": "83",
 "local": false,
 "delay": 0,
 "channel": "beIN"
@@ -125,13 +125,13 @@
 "away": {
 "name": "Sunderland",
 "abbr": "SUN",
-"score": "1",
+"score": "2",
 "ar": "سندرلاند"
 },
 "kickoff": "2026-12-26T15:00Z",
 "state": "in",
-"status_text": "HT",
-"minute": "45'+3",
+"status_text": "82'",
+"minute": "82",
 "local": false,
 "delay": 0,
 "channel": "beIN"
