@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-26T21:38:34.450534Z",
+"generated_at": "2026-12-26T22:14:26.357472Z",
 "window": {
 "from": "2026-12-26",
 "to": "2027-01-05"
@@ -181,9 +181,9 @@
 "ar": "مانشستر سيتي"
 },
 "kickoff": "2026-12-26T20:00Z",
-"state": "in",
-"status_text": "79'",
-"minute": "79",
+"state": "post",
+"status_text": "FT",
+"minute": "90'+9",
 "local": false,
 "delay": 0,
 "channel": "beIN"
