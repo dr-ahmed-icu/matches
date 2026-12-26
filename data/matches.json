@@ -1,10 +1,10 @@
 {
-"generated_at": "2026-12-26T00:14:50.685062Z",
+"generated_at": "2026-12-26T00:53:18.382025Z",
 "window": {
 "from": "2026-12-26",
-"to": "2027-01-04"
+"to": "2027-01-05"
 },
-"count": 67,
+"count": 79,
 "matches": [
 {
 "id": "e401878737",
@@ -441,6 +441,110 @@
 "ar": "الاتحاد السكندري"
 },
 "kickoff": "2026-12-28T18:00:00Z",
+"state": "pre",
+"status_text": "NS",
+"minute": null,
+"local": true,
+"delay": 15,
+"channel": "أون سبورت"
+},
+{
+"id": "sm9qjm",
+"src": "ssa",
+"league": "الدوري المصري",
+"group": "local",
+"league_id": "l2q",
+"home": {
+"name": "Wadi Degla",
+"abbr": "",
+"score": null,
+"ar": "وادي دجلة"
+},
+"away": {
+"name": "Asyut Petroleum",
+"abbr": "",
+"score": null,
+"ar": "بترول أسيوط"
+},
+"kickoff": "2026-12-29T15:00:00Z",
+"state": "pre",
+"status_text": "NS",
+"minute": null,
+"local": true,
+"delay": 15,
+"channel": "أون سبورت"
+},
+{
+"id": "sm9qjo",
+"src": "ssa",
+"league": "الدوري المصري",
+"group": "local",
+"league_id": "l2q",
+"home": {
+"name": "El Gaish",
+"abbr": "",
+"score": null,
+"ar": "طلائع الجيش"
+},
+"away": {
+"name": "Ceramica Cleopatra",
+"abbr": "",
+"score": null,
+"ar": "سيراميكا كليوباترا"
+},
+"kickoff": "2026-12-29T15:00:00Z",
+"state": "pre",
+"status_text": "NS",
+"minute": null,
+"local": true,
+"delay": 15,
+"channel": "أون سبورت"
+},
+{
+"id": "sm9qjh",
+"src": "ssa",
+"league": "الدوري المصري",
+"group": "local",
+"league_id": "l2q",
+"home": {
+"name": "Modern Sport",
+"abbr": "",
+"score": null,
+"ar": "مودرن سبورت"
+},
+"away": {
+"name": "Al Masry",
+"abbr": "",
+"score": null,
+"ar": "المصري"
+},
+"kickoff": "2026-12-29T18:00:00Z",
+"state": "pre",
+"status_text": "NS",
+"minute": null,
+"local": true,
+"delay": 15,
+"channel": "أون سبورت"
+},
+{
+"id": "sm9qjj",
+"src": "ssa",
+"league": "الدوري المصري",
+"group": "local",
+"league_id": "l2q",
+"home": {
+"name": "ZED",
+"abbr": "",
+"score": null,
+"ar": "زد"
+},
+"away": {
+"name": "Smouha",
+"abbr": "",
+"score": null,
+"ar": "سموحة"
+},
+"kickoff": "2026-12-29T18:00:00Z",
 "state": "pre",
 "status_text": "NS",
 "minute": null,
@@ -1741,6 +1845,214 @@
 "ar": "ألافيس"
 },
 "kickoff": "2027-01-04T20:00Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": "beIN"
+},
+{
+"id": "e401875099",
+"src": "espn",
+"league": "الدوري الإيطالي",
+"group": "international",
+"league_id": 730,
+"home": {
+"name": "Venezia",
+"abbr": "VEN",
+"score": "0",
+"ar": "فينيسيا"
+},
+"away": {
+"name": "AS Roma",
+"abbr": "ROMA",
+"score": "0",
+"ar": "روما"
+},
+"kickoff": "2027-01-05T17:30Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": "STARZPLAY"
+},
+{
+"id": "e401875126",
+"src": "espn",
+"league": "الدوري الإيطالي",
+"group": "international",
+"league_id": 730,
+"home": {
+"name": "Genoa",
+"abbr": "GEN",
+"score": "0",
+"ar": "جنوى"
+},
+"away": {
+"name": "Monza",
+"abbr": "MON",
+"score": "0",
+"ar": "مونزا"
+},
+"kickoff": "2027-01-05T17:30Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": "STARZPLAY"
+},
+{
+"id": "e401879169",
+"src": "espn",
+"league": "الدوري الإنجليزي",
+"group": "international",
+"league_id": 700,
+"home": {
+"name": "Nottingham Forest",
+"abbr": "NFO",
+"score": "0",
+"ar": "نوتنجهام فورست"
+},
+"away": {
+"name": "Hull City",
+"abbr": "HUL",
+"score": "0",
+"ar": "هال سيتي"
+},
+"kickoff": "2027-01-05T19:30Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": "beIN"
+},
+{
+"id": "e401879174",
+"src": "espn",
+"league": "الدوري الإنجليزي",
+"group": "international",
+"league_id": 700,
+"home": {
+"name": "Everton",
+"abbr": "EVE",
+"score": "0",
+"ar": "إيفرتون"
+},
+"away": {
+"name": "Aston Villa",
+"abbr": "AVL",
+"score": "0",
+"ar": "أستون فيلا"
+},
+"kickoff": "2027-01-05T19:30Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": "beIN"
+},
+{
+"id": "e401879176",
+"src": "espn",
+"league": "الدوري الإنجليزي",
+"group": "international",
+"league_id": 700,
+"home": {
+"name": "Brighton & Hove Albion",
+"abbr": "BHA",
+"score": "0",
+"ar": "برايتون"
+},
+"away": {
+"name": "AFC Bournemouth",
+"abbr": "BOU",
+"score": "0",
+"ar": "بورنموث"
+},
+"kickoff": "2027-01-05T19:30Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": "beIN"
+},
+{
+"id": "e401879177",
+"src": "espn",
+"league": "الدوري الإنجليزي",
+"group": "international",
+"league_id": 700,
+"home": {
+"name": "Arsenal",
+"abbr": "ARS",
+"score": "0",
+"ar": "أرسنال"
+},
+"away": {
+"name": "Brentford",
+"abbr": "BRE",
+"score": "0",
+"ar": "برينتفورد"
+},
+"kickoff": "2027-01-05T19:30Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": "beIN"
+},
+{
+"id": "e401875034",
+"src": "espn",
+"league": "الدوري الإيطالي",
+"group": "international",
+"league_id": 730,
+"home": {
+"name": "AC Milan",
+"abbr": "MIL",
+"score": "0",
+"ar": "ميلان"
+},
+"away": {
+"name": "Fiorentina",
+"abbr": "FIO",
+"score": "0",
+"ar": "فيورنتينا"
+},
+"kickoff": "2027-01-05T19:45Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": "STARZPLAY"
+},
+{
+"id": "e401878727",
+"src": "espn",
+"league": "الدوري الإنجليزي",
+"group": "international",
+"league_id": 700,
+"home": {
+"name": "Sunderland",
+"abbr": "SUN",
+"score": "0",
+"ar": "سندرلاند"
+},
+"away": {
+"name": "Liverpool",
+"abbr": "LIV",
+"score": "0",
+"ar": "ليفربول"
+},
+"kickoff": "2027-01-05T20:15Z",
 "state": "pre",
 "status_text": "Scheduled",
 "minute": "0",
