@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-26T14:18:40.411218Z",
+"generated_at": "2026-12-26T14:55:41.205234Z",
 "window": {
 "from": "2026-12-26",
 "to": "2027-01-05"
@@ -25,9 +25,9 @@
 "ar": "ليدز يونايتد"
 },
 "kickoff": "2026-12-26T12:30Z",
-"state": "in",
-"status_text": "90'",
-"minute": "90",
+"state": "post",
+"status_text": "FT",
+"minute": "90'+4",
 "local": false,
 "delay": 0,
 "channel": "beIN"
