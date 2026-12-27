@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-27T15:12:53.828907Z",
+"generated_at": "2026-12-27T15:54:04.490232Z",
 "window": {
 "from": "2026-12-26",
 "to": "2027-01-06"
@@ -197,19 +197,19 @@
 "home": {
 "name": "Coventry City",
 "abbr": "COV",
-"score": "0",
+"score": "1",
 "ar": "كوفنتري سيتي"
 },
 "away": {
 "name": "Chelsea",
 "abbr": "CHE",
-"score": "1",
+"score": "3",
 "ar": "تشيلسي"
 },
 "kickoff": "2026-12-27T14:00Z",
 "state": "in",
-"status_text": "56'",
-"minute": "56",
+"status_text": "90'+7'",
+"minute": "90'+7",
 "local": false,
 "delay": 0,
 "channel": "beIN"
@@ -223,7 +223,7 @@
 "home": {
 "name": "Enppi",
 "abbr": "",
-"score": 0,
+"score": 1,
 "ar": "إنبي"
 },
 "away": {
@@ -234,8 +234,8 @@
 },
 "kickoff": "2026-12-27T15:00:00Z",
 "state": "in",
-"status_text": "9",
-"minute": 9,
+"status_text": "45",
+"minute": 45,
 "local": true,
 "delay": 15,
 "channel": "أون سبورت"
