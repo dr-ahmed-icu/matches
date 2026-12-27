@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-27T14:36:09.570351Z",
+"generated_at": "2026-12-27T15:12:53.828907Z",
 "window": {
 "from": "2026-12-26",
 "to": "2027-01-06"
@@ -208,8 +208,8 @@
 },
 "kickoff": "2026-12-27T14:00Z",
 "state": "in",
-"status_text": "36'",
-"minute": "36",
+"status_text": "56'",
+"minute": "56",
 "local": false,
 "delay": 0,
 "channel": "beIN"
@@ -223,19 +223,19 @@
 "home": {
 "name": "Enppi",
 "abbr": "",
-"score": null,
+"score": 0,
 "ar": "إنبي"
 },
 "away": {
 "name": "National Bank Egypt",
 "abbr": "",
-"score": null,
+"score": 0,
 "ar": "البنك الأهلي"
 },
 "kickoff": "2026-12-27T15:00:00Z",
-"state": "pre",
-"status_text": "NS",
-"minute": null,
+"state": "in",
+"status_text": "9",
+"minute": 9,
 "local": true,
 "delay": 15,
 "channel": "أون سبورت"
