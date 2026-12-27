@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-27T17:50:42.237278Z",
+"generated_at": "2026-12-27T18:34:38.951304Z",
 "window": {
 "from": "2026-12-26",
 "to": "2027-01-06"
@@ -285,9 +285,9 @@
 "ar": "نوتنجهام فورست"
 },
 "kickoff": "2026-12-27T16:30Z",
-"state": "in",
-"status_text": "63'",
-"minute": "63",
+"state": "post",
+"status_text": "FT",
+"minute": "90'+6",
 "local": false,
 "delay": 0,
 "channel": "beIN"
@@ -301,19 +301,19 @@
 "home": {
 "name": "Pyramids",
 "abbr": "",
-"score": null,
+"score": 1,
 "ar": "بيراميدز"
 },
 "away": {
 "name": "Zamalek",
 "abbr": "",
-"score": null,
+"score": 0,
 "ar": "الزمالك"
 },
 "kickoff": "2026-12-27T18:00:00Z",
-"state": "pre",
-"status_text": "NS",
-"minute": null,
+"state": "in",
+"status_text": "32",
+"minute": 32,
 "local": true,
 "delay": 15,
 "channel": "أون سبورت"
