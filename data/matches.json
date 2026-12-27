@@ -1,10 +1,10 @@
 {
-"generated_at": "2026-12-26T23:58:54.387846Z",
+"generated_at": "2026-12-27T00:51:19.134585Z",
 "window": {
 "from": "2026-12-26",
-"to": "2027-01-05"
+"to": "2027-01-06"
 },
-"count": 79,
+"count": 88,
 "matches": [
 {
 "id": "e401878737",
@@ -2053,6 +2053,240 @@
 "ar": "ليفربول"
 },
 "kickoff": "2027-01-05T20:15Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": "beIN"
+},
+{
+"id": "e401875070",
+"src": "espn",
+"league": "الدوري الإيطالي",
+"group": "international",
+"league_id": 730,
+"home": {
+"name": "Juventus",
+"abbr": "JUV",
+"score": "0",
+"ar": "يوفنتوس"
+},
+"away": {
+"name": "Torino",
+"abbr": "TOR",
+"score": "0",
+"ar": "تورينو"
+},
+"kickoff": "2027-01-06T11:30Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": "STARZPLAY"
+},
+{
+"id": "e401875033",
+"src": "espn",
+"league": "الدوري الإيطالي",
+"group": "international",
+"league_id": 730,
+"home": {
+"name": "Lecce",
+"abbr": "LEC",
+"score": "0",
+"ar": "ليتشي"
+},
+"away": {
+"name": "Parma",
+"abbr": "PAR",
+"score": "0",
+"ar": "بارما"
+},
+"kickoff": "2027-01-06T14:00Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": "STARZPLAY"
+},
+{
+"id": "e401875087",
+"src": "espn",
+"league": "الدوري الإيطالي",
+"group": "international",
+"league_id": 730,
+"home": {
+"name": "Frosinone",
+"abbr": "FRO",
+"score": "0",
+"ar": "فروزينوني"
+},
+"away": {
+"name": "Bologna",
+"abbr": "BOL",
+"score": "0",
+"ar": "بولونيا"
+},
+"kickoff": "2027-01-06T14:00Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": "STARZPLAY"
+},
+{
+"id": "e401874843",
+"src": "espn",
+"league": "الدوري الإيطالي",
+"group": "international",
+"league_id": 730,
+"home": {
+"name": "Atalanta",
+"abbr": "ATA",
+"score": "0",
+"ar": "أتالانتا"
+},
+"away": {
+"name": "Como",
+"abbr": "COMO",
+"score": "0",
+"ar": "كومو"
+},
+"kickoff": "2027-01-06T17:00Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": "STARZPLAY"
+},
+{
+"id": "e401879172",
+"src": "espn",
+"league": "الدوري الإنجليزي",
+"group": "international",
+"league_id": 700,
+"home": {
+"name": "Ipswich Town",
+"abbr": "IPS",
+"score": "0",
+"ar": "إبسويتش تاون"
+},
+"away": {
+"name": "Coventry City",
+"abbr": "COV",
+"score": "0",
+"ar": "كوفنتري سيتي"
+},
+"kickoff": "2027-01-06T19:30Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": "beIN"
+},
+{
+"id": "e401879173",
+"src": "espn",
+"league": "الدوري الإنجليزي",
+"group": "international",
+"league_id": 700,
+"home": {
+"name": "Fulham",
+"abbr": "FUL",
+"score": "0",
+"ar": "فولهام"
+},
+"away": {
+"name": "Tottenham Hotspur",
+"abbr": "TOT",
+"score": "0",
+"ar": "توتنهام"
+},
+"kickoff": "2027-01-06T19:30Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": "beIN"
+},
+{
+"id": "e401879175",
+"src": "espn",
+"league": "الدوري الإنجليزي",
+"group": "international",
+"league_id": 700,
+"home": {
+"name": "Crystal Palace",
+"abbr": "CRY",
+"score": "0",
+"ar": "كريستال بالاس"
+},
+"away": {
+"name": "Chelsea",
+"abbr": "CHE",
+"score": "0",
+"ar": "تشيلسي"
+},
+"kickoff": "2027-01-06T19:30Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": "beIN"
+},
+{
+"id": "e401874778",
+"src": "espn",
+"league": "الدوري الإيطالي",
+"group": "international",
+"league_id": 730,
+"home": {
+"name": "Lazio",
+"abbr": "LAZ",
+"score": "0",
+"ar": "لاتسيو"
+},
+"away": {
+"name": "Internazionale",
+"abbr": "INT",
+"score": "0",
+"ar": "إنتر ميلان"
+},
+"kickoff": "2027-01-06T19:45Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": "STARZPLAY"
+},
+{
+"id": "e401879171",
+"src": "espn",
+"league": "الدوري الإنجليزي",
+"group": "international",
+"league_id": 700,
+"home": {
+"name": "Leeds United",
+"abbr": "LEE",
+"score": "0",
+"ar": "ليدز يونايتد"
+},
+"away": {
+"name": "Manchester City",
+"abbr": "MNC",
+"score": "0",
+"ar": "مانشستر سيتي"
+},
+"kickoff": "2027-01-06T20:15Z",
 "state": "pre",
 "status_text": "Scheduled",
 "minute": "0",
