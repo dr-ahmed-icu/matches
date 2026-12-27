@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-27T18:38:08.713397Z",
+"generated_at": "2026-12-27T19:19:10.130030Z",
 "window": {
 "from": "2026-12-26",
 "to": "2027-01-06"
@@ -337,9 +337,9 @@
 "ar": "أرسنال"
 },
 "kickoff": "2026-12-27T19:00Z",
-"state": "pre",
-"status_text": "Scheduled",
-"minute": "0",
+"state": "in",
+"status_text": "19'",
+"minute": "19",
 "local": false,
 "delay": 0,
 "channel": "beIN"
