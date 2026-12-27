@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-27T15:54:04.490232Z",
+"generated_at": "2026-12-27T16:30:40.669570Z",
 "window": {
 "from": "2026-12-26",
 "to": "2027-01-06"
@@ -207,9 +207,9 @@
 "ar": "تشيلسي"
 },
 "kickoff": "2026-12-27T14:00Z",
-"state": "in",
-"status_text": "90'+7'",
-"minute": "90'+7",
+"state": "post",
+"status_text": "FT",
+"minute": "90'+8",
 "local": false,
 "delay": 0,
 "channel": "beIN"
@@ -234,8 +234,8 @@
 },
 "kickoff": "2026-12-27T15:00:00Z",
 "state": "in",
-"status_text": "45",
-"minute": 45,
+"status_text": "62",
+"minute": 62,
 "local": true,
 "delay": 15,
 "channel": "أون سبورت"
