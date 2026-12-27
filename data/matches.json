@@ -1,37 +1,11 @@
 {
-"generated_at": "2026-12-27T22:56:51.482117Z",
+"generated_at": "2026-12-27T23:30:21.026770Z",
 "window": {
 "from": "2026-12-26",
 "to": "2027-01-06"
 },
-"count": 83,
+"count": 82,
 "matches": [
-{
-"id": "e401878733",
-"src": "espn",
-"league": "الدوري الإنجليزي",
-"group": "international",
-"league_id": 700,
-"home": {
-"name": "Hull City",
-"abbr": "HUL",
-"score": "1",
-"ar": "هال سيتي"
-},
-"away": {
-"name": "Liverpool",
-"abbr": "LIV",
-"score": "1",
-"ar": "ليفربول"
-},
-"kickoff": "2026-12-26T17:30Z",
-"state": "post",
-"status_text": "FT",
-"minute": "90'+6",
-"local": false,
-"delay": 0,
-"channel": "beIN"
-},
 {
 "id": "e401878732",
 "src": "espn",
