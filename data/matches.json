@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-27T20:29:37.180090Z",
+"generated_at": "2026-12-27T21:06:46.975339Z",
 "window": {
 "from": "2026-12-26",
 "to": "2027-01-06"
@@ -327,7 +327,7 @@
 "home": {
 "name": "Crystal Palace",
 "abbr": "CRY",
-"score": "0",
+"score": "1",
 "ar": "كريستال بالاس"
 },
 "away": {
@@ -337,9 +337,9 @@
 "ar": "أرسنال"
 },
 "kickoff": "2026-12-27T19:00Z",
-"state": "in",
-"status_text": "72'",
-"minute": "72",
+"state": "post",
+"status_text": "FT",
+"minute": "90'+6",
 "local": false,
 "delay": 0,
 "channel": "beIN"
