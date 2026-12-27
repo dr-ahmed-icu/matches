@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-27T16:30:40.669570Z",
+"generated_at": "2026-12-27T17:11:29.624299Z",
 "window": {
 "from": "2026-12-26",
 "to": "2027-01-06"
@@ -233,9 +233,9 @@
 "ar": "البنك الأهلي"
 },
 "kickoff": "2026-12-27T15:00:00Z",
-"state": "in",
-"status_text": "62",
-"minute": 62,
+"state": "post",
+"status_text": "FT",
+"minute": null,
 "local": true,
 "delay": 15,
 "channel": "أون سبورت"
@@ -285,9 +285,9 @@
 "ar": "نوتنجهام فورست"
 },
 "kickoff": "2026-12-27T16:30Z",
-"state": "pre",
-"status_text": "Scheduled",
-"minute": "0",
+"state": "in",
+"status_text": "41'",
+"minute": "41",
 "local": false,
 "delay": 0,
 "channel": "beIN"
