@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-27T19:55:33.275949Z",
+"generated_at": "2026-12-27T20:29:37.180090Z",
 "window": {
 "from": "2026-12-26",
 "to": "2027-01-06"
@@ -333,13 +333,13 @@
 "away": {
 "name": "Arsenal",
 "abbr": "ARS",
-"score": "0",
+"score": "1",
 "ar": "أرسنال"
 },
 "kickoff": "2026-12-27T19:00Z",
 "state": "in",
-"status_text": "HT",
-"minute": "45'+1",
+"status_text": "72'",
+"minute": "72",
 "local": false,
 "delay": 0,
 "channel": "beIN"
