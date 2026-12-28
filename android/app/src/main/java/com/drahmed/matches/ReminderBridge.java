@@ -73,6 +73,21 @@ public class ReminderBridge {
         pi.cancel();
     }
 
+    /** صفحة البث بتاعة الناقل، ملء الشاشة جوّه التطبيق، من غير متصفح خارجي. */
+    @JavascriptInterface
+    public void openStream(String url) {
+        if (url == null || url.isEmpty()) return;
+        activity.runOnUiThread(() -> {
+            try {
+                Intent i = new Intent(activity, StreamActivity.class);
+                i.putExtra("url", url);
+                activity.startActivity(i);
+            } catch (Exception e) {
+                openUrl(url, "");
+            }
+        });
+    }
+
     @JavascriptInterface
     public void openUrl(String url, String pkg) {
         activity.runOnUiThread(() -> {

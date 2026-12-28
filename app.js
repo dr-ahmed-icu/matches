@@ -285,6 +285,12 @@
     const a = e.target.closest ? e.target.closest('a.watch') : null;
     if (a) {
       const n = native();
+      if (n && n.openStream && a.href.indexOf('koraplus.com') !== -1) {
+        // البث المجاني بيفتح جوّه التطبيق نفسه، مش في المتصفح
+        e.preventDefault();
+        try { n.openStream(a.href); } catch (err) {}
+        return;
+      }
       if (n && n.openUrl) {
         e.preventDefault();
         try { n.openUrl(a.href, a.getAttribute('data-pkg') || ''); } catch (err) {}

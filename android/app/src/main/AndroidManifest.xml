@@ -28,6 +28,13 @@
             </intent-filter>
         </activity>
 
+        <!-- شاشة البث: صفحة الناقل الرسمية ملء الشاشة جوّه التطبيق -->
+        <activity
+            android:name=".StreamActivity"
+            android:exported="false"
+            android:configChanges="orientation|screenSize|keyboardHidden|uiMode"
+            android:theme="@android:style/Theme.Material.NoActionBar" />
+
         <receiver
             android:name=".ReminderReceiver"
             android:exported="false" />
