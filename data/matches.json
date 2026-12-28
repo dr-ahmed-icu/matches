@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-28T17:51:24.886166Z",
+"generated_at": "2026-12-28T18:42:51.351285Z",
 "window": {
 "from": "2026-12-27",
 "to": "2027-01-07"
@@ -223,19 +223,19 @@
 "home": {
 "name": "Al Qanah",
 "abbr": "",
-"score": null,
+"score": 0,
 "ar": "القناة"
 },
 "away": {
 "name": "Petrojet",
 "abbr": "",
-"score": null,
+"score": 0,
 "ar": "بتروجت"
 },
 "kickoff": "2026-12-28T18:00:00Z",
-"state": "pre",
-"status_text": "NS",
-"minute": null,
+"state": "in",
+"status_text": "42",
+"minute": 42,
 "local": true,
 "delay": 15,
 "channel": "أون سبورت"
@@ -249,19 +249,19 @@
 "home": {
 "name": "Al Ahly",
 "abbr": "",
-"score": null,
+"score": 0,
 "ar": "الأهلي"
 },
 "away": {
 "name": "Al Ittihad",
 "abbr": "",
-"score": null,
+"score": 0,
 "ar": "الاتحاد السكندري"
 },
 "kickoff": "2026-12-28T18:00:00Z",
-"state": "pre",
-"status_text": "NS",
-"minute": null,
+"state": "in",
+"status_text": "42",
+"minute": 42,
 "local": true,
 "delay": 15,
 "channel": "أون سبورت"
