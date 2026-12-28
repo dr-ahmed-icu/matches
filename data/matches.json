@@ -1,10 +1,10 @@
 {
-"generated_at": "2026-12-28T20:17:15.812127Z",
+"generated_at": "2026-12-28T21:00:08.503352Z",
 "window": {
 "from": "2026-12-27",
 "to": "2027-01-07"
 },
-"count": 84,
+"count": 83,
 "matches": [
 {
 "id": "e401878736",
@@ -31,32 +31,6 @@
 "local": false,
 "delay": 0,
 "channel": "beIN"
-},
-{
-"id": "sm9qjg",
-"src": "ssa",
-"league": "الدوري المصري",
-"group": "local",
-"league_id": "l2q",
-"home": {
-"name": "Enppi",
-"abbr": "",
-"score": 1,
-"ar": "إنبي"
-},
-"away": {
-"name": "National Bank Egypt",
-"abbr": "",
-"score": 0,
-"ar": "البنك الأهلي"
-},
-"kickoff": "2026-12-27T15:00:00Z",
-"state": "post",
-"status_text": "FT",
-"minute": null,
-"local": true,
-"delay": 15,
-"channel": "أون سبورت"
 },
 {
 "id": "e401931475",
