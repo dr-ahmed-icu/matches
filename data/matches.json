@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-28T16:10:02.939294Z",
+"generated_at": "2026-12-28T17:03:17.434792Z",
 "window": {
 "from": "2026-12-27",
 "to": "2027-01-07"
@@ -181,9 +181,9 @@
 "ar": "غزل المحلة"
 },
 "kickoff": "2026-12-28T15:00:00Z",
-"state": "in",
-"status_text": "47",
-"minute": 47,
+"state": "post",
+"status_text": "FT",
+"minute": null,
 "local": true,
 "delay": 15,
 "channel": "أون سبورت"
@@ -197,7 +197,7 @@
 "home": {
 "name": "Arab Contractors",
 "abbr": "",
-"score": 0,
+"score": 1,
 "ar": "المقاولون العرب"
 },
 "away": {
@@ -207,9 +207,9 @@
 "ar": "أبو قير للأسمدة"
 },
 "kickoff": "2026-12-28T15:00:00Z",
-"state": "in",
-"status_text": "46",
-"minute": 46,
+"state": "post",
+"status_text": "FT",
+"minute": null,
 "local": true,
 "delay": 15,
 "channel": "أون سبورت"
