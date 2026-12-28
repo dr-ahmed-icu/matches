@@ -54,13 +54,17 @@
     'الدوري المصري': { via: 'كورة بلس' },
     'تصفيات كأس العالم - أفريقيا': { via: 'FIFA+', url: 'https://www.plus.fifa.com/' },
   };
-  // بديل الدوري المصري لو مفيش صفحة ماتش: كورة بلس (موقع أون سبورت مش شغال)
+  // كورة بلس مالها قسم «بث مباشر» منفصل (‎/live و /matches/live بيرجعوا 404)، فأقرب قسم
+  // فيه لينكات البث هو صفحة مباريات اليوم
+  const KORA_MATCHES = 'https://koraplus.com/matches';
 
   function watchFor(m) {
     if (m.league === 'تصفيات كأس العالم - أفريقيا') return { label: 'FIFA+', url: FREE[m.league].url, pkg: '' };
-    // الدوري المصري: صفحة البث المباشر بس، اللي فيها المشغل. مفيش صفحة بث = مفيش زر،
-    // بدل ما نوديه على صفحة إحصائيات ويسيب الماتش
-    if (m.league === 'الدوري المصري') return m.watch ? { label: 'كورة بلس', url: m.watch, pkg: '' } : null;
+    // الدوري المصري: صفحة البث المباشر لو موجودة، وإلا قسم مباريات كورة بلس اللي فيه لينكات البث.
+    // صفحة الإحصائيات مش وجهة، وكل ماتش مصري لازم يبقى ليه زر.
+    if (m.league === 'الدوري المصري') {
+      return { label: 'كورة بلس', url: m.watch || KORA_MATCHES, pkg: '' };
+    }
     const c = WATCH[m.channel];
     return c ? { label: c.label, url: c.url, pkg: c.pkg } : null;
   }
@@ -285,8 +289,8 @@
     const a = e.target.closest ? e.target.closest('a.watch') : null;
     if (a) {
       const n = native();
-      if (n && n.openStream && a.href.indexOf('koraplus.com') !== -1) {
-        // البث المجاني بيفتح جوّه التطبيق نفسه، مش في المتصفح
+      if (n && n.openStream) {
+        // كل لينكات المشاهدة بتفتح جوّه التطبيق، مفيش خروج للمتصفح
         e.preventDefault();
         try { n.openStream(a.href); } catch (err) {}
         return;

@@ -31,7 +31,7 @@ page or app (`WATCH` in `app.js`):
 | --- | --- | --- |
 | beIN | https://www.beinsports.com/ar-mena | ptv.bein.mena (beIN CONNECT) |
 | STARZPLAY | https://starzplay.com/ar | com.parsifal.starz |
-| أون سبورت | the match's live-stream page on كورة بلس, and only when that page exists | — |
+| أون سبورت | the match's live-stream page on كورة بلس, else its matches section (koraplus.com/matches) | — |
 
 كورة بلس (koraplus.com) is ON Sport's own digital platform: its «من نحن» says it is published by
 the United Media Services Company, ON Sport's app listing calls it «المنصة الرقمية الرائدة للشبكة»,
