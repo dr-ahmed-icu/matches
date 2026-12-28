@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-28T14:23:49.307526Z",
+"generated_at": "2026-12-28T15:16:22.681444Z",
 "window": {
 "from": "2026-12-27",
 "to": "2027-01-07"
@@ -171,19 +171,19 @@
 "home": {
 "name": "El Gouna",
 "abbr": "",
-"score": null,
+"score": 0,
 "ar": "الجونة"
 },
 "away": {
 "name": "Ghazl El Mahallah",
 "abbr": "",
-"score": null,
+"score": 0,
 "ar": "غزل المحلة"
 },
 "kickoff": "2026-12-28T15:00:00Z",
-"state": "pre",
-"status_text": "NS",
-"minute": null,
+"state": "in",
+"status_text": "17",
+"minute": 17,
 "local": true,
 "delay": 15,
 "channel": "أون سبورت"
@@ -197,19 +197,19 @@
 "home": {
 "name": "Arab Contractors",
 "abbr": "",
-"score": null,
+"score": 0,
 "ar": "المقاولون العرب"
 },
 "away": {
 "name": "Abu Qir Semad",
 "abbr": "",
-"score": null,
+"score": 0,
 "ar": "أبو قير للأسمدة"
 },
 "kickoff": "2026-12-28T15:00:00Z",
-"state": "pre",
-"status_text": "NS",
-"minute": null,
+"state": "in",
+"status_text": "16",
+"minute": 16,
 "local": true,
 "delay": 15,
 "channel": "أون سبورت"
