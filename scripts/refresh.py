@@ -15,6 +15,7 @@ The Egyptian league call is skipped in live mode unless a match from it is insid
 its kickoff window, which keeps the free plan's daily quota intact.
 """
 import argparse, json, os, re, sys, time, urllib.request, urllib.error, datetime, hashlib, pathlib
+from urllib.parse import unquote
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -206,6 +207,8 @@ def kora_pages():
         return []
     out = []
     for path in set(re.findall(r'href="(/(?:matchdetails|article)/[^"]+)"', html)):
+        # بعض الردود بترجع اللينك متشفّر (%%D8%%A7...) فبنفكّه قبل مطابقة الأسماء
+        path = unquote(path)
         parts = path.split("/")
         if len(parts) < 3:
             continue
