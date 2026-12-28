@@ -37,6 +37,114 @@
   const hue = (s) => { let h = 0; for (const c of s) h = (h * 31 + c.charCodeAt(0)) % 360; return h; };
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
+  const ICON_PLAY = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
+  const ICON_BELL = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22a2.5 2.5 0 0 0 2.45-2h-4.9A2.5 2.5 0 0 0 12 22zm7-6V11a7 7 0 1 0-14 0v5l-2 2v1h18v-1l-2-2z"/></svg>';
+  const ICON_CHECK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>';
+  const ICON_TV = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="12" rx="2.5"/><path d="M8 4l4 4 4-4"/></svg>';
+
+  /* ---------- القناة الناقلة: زر «شاهد» ---------- */
+  // اللينك الرسمي لكل ناقل، متأكد منه على موقع الناقل نفسه. أي قناة مش متأكد منها بتفضل من غير زر.
+  const WATCH = {
+    'beIN': { label: 'beIN CONNECT', url: 'https://www.beinsports.com/ar-mena', pkg: 'ptv.bein.mena' },
+    'STARZPLAY': { label: 'STARZPLAY', url: 'https://starzplay.com/ar', pkg: 'com.parsifal.starz' },
+    'أون سبورت': { label: 'كورة بلس', url: 'https://koraplus.com/', pkg: '' },
+  };
+  // مسابقات ليها بث رسمي مجاني من صاحب الحق، متأكد منها بمصدر رسمي
+  const FREE = {
+    'الدوري المصري': { via: 'كورة بلس' },
+    'تصفيات كأس العالم - أفريقيا': { via: 'FIFA+', url: 'https://www.plus.fifa.com/' },
+  };
+  const ON_SPORT = 'https://www.onsportplus.com/';
+
+  function watchFor(m) {
+    if (m.league === 'تصفيات كأس العالم - أفريقيا') return { label: 'FIFA+', url: FREE[m.league].url, pkg: '' };
+    // الدوري المصري: صفحة الماتش على كورة بلس لو الرفريش لقاها، وإلا صفحة أون سبورت الرسمية
+    if (m.league === 'الدوري المصري') return { label: 'كورة بلس', url: m.watch || ON_SPORT, pkg: '' };
+    const c = WATCH[m.channel];
+    return c ? { label: c.label, url: c.url, pkg: c.pkg } : null;
+  }
+
+  /* ---------- التنبيه قبل الماتش بربع ساعة ---------- */
+  const REM_KEY = 'matches-reminders-v1';
+  const FIRED_KEY = 'matches-reminders-fired-v1';
+  const LEAD = 15 * 60 * 1000;
+  const reminders = readJSON(REM_KEY, {});
+  const fired = readJSON(FIRED_KEY, {});
+  function readJSON(k, d) { try { return JSON.parse(localStorage.getItem(k)) || d; } catch (e) { return d; } }
+  function saveJSON(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  const remindAt = (m) => new Date(new Date(m.kickoff).getTime() - LEAD);
+  const titleOf = (m) => (m.home.ar || m.home.name) + ' × ' + (m.away.ar || m.away.name);
+  const bodyOf = (m) => 'بعد 15 دقيقة · ' + (m.channel ? m.channel : 'الماتش على وشك يبدأ');
+  const native = () => (window.MatchesNative && window.MatchesNative.available && window.MatchesNative.available()) ? window.MatchesNative : null;
+
+  function askPermission() {
+    const n = native();
+    if (n && n.requestNotificationPermission) { try { n.requestNotificationPermission(); return; } catch (e) {} }
+    if (typeof Notification !== 'undefined' && Notification.permission === 'default') {
+      try { Notification.requestPermission(); } catch (e) {}
+    }
+  }
+
+  function scheduleNative(m) {
+    const n = native(); if (!n || !n.schedule) return;
+    try { n.schedule(m.id, titleOf(m), bodyOf(m), remindAt(m).getTime()); } catch (e) {}
+  }
+  function cancelNative(id) {
+    const n = native(); if (!n || !n.cancel) return;
+    try { n.cancel(id); } catch (e) {}
+  }
+  function syncReminders() {
+    if (!state.data) return;
+    for (const id of Object.keys(reminders)) {
+      const m = state.data.matches.find((x) => x.id === id);
+      if (m && !fired[id]) scheduleNative(m);
+    }
+  }
+
+  async function fire(m) {
+    const opts = { body: bodyOf(m), tag: m.id, icon: './icons/icon-192.png', dir: 'rtl', lang: 'ar' };
+    try {
+      if ('serviceWorker' in navigator) {
+        const reg = await navigator.serviceWorker.ready;
+        if (reg && reg.showNotification) { await reg.showNotification(titleOf(m), opts); return true; }
+      }
+    } catch (e) {}
+    try { new Notification(titleOf(m), opts); return true; } catch (e) { return false; }
+  }
+
+  // جوّا تطبيق أندرويد الإشعار جاي من الألارم نفسه، فمش بنبعت واحد تاني من الصفحة
+  async function runReminder(m, id) {
+    if (native()) { fired[id] = 1; saveJSON(FIRED_KEY, fired); return; }
+    const ok = await fire(m);
+    const denied = typeof Notification !== 'undefined' && Notification.permission === 'denied';
+    if (ok || denied) { fired[id] = 1; saveJSON(FIRED_KEY, fired); }
+  }
+
+  function checkReminders() {
+    if (!state.data) return;
+    const now = Date.now();
+    let changed = false;
+    for (const id of Object.keys(reminders)) {
+      const ko = new Date(reminders[id]).getTime();
+      const at = ko - LEAD;
+      if (!fired[id] && now >= at && now <= ko + 5 * 60 * 1000) {
+        const m = state.data.matches.find((x) => x.id === id);
+        if (m) { runReminder(m, id); changed = true; }
+      }
+      if (now > ko + 3 * 60 * 60 * 1000) { delete reminders[id]; delete fired[id]; saveJSON(FIRED_KEY, fired); changed = true; }
+    }
+    if (changed) { saveJSON(REM_KEY, reminders); render(); }
+  }
+
+  function toggleReminder(id) {
+    const m = state.data && state.data.matches.find((x) => x.id === id);
+    if (!m) return;
+    if (reminders[id]) { delete reminders[id]; cancelNative(id); }
+    else { reminders[id] = m.kickoff; askPermission(); scheduleNative(m); }
+    saveJSON(REM_KEY, reminders);
+    render();
+  }
+
   function statusLine(m) {
     if (m.state === 'postponed') return { cls: '', text: 'مؤجلة' };
     if (m.state === 'canceled') return { cls: '', text: 'ملغاة' };
@@ -73,12 +181,20 @@
         const hCls = hasScore && hs > as ? ' win' : hasScore && hs < as ? ' lose' : '';
         const aCls = hasScore && as > hs ? ' win' : hasScore && as < hs ? ' lose' : '';
         const delayNote = m.state === 'in' && m.delay ? '<div class="footnote">النتيجة متأخرة حوالي ' + m.delay + ' دقيقة</div>' : '';
+        const free = FREE[m.league];
+        const w = watchFor(m);
+        const canRemind = m.state === 'pre' && remindAt(m).getTime() > Date.now();
+        const on = !!reminders[m.id];
+        const acts = (w || canRemind) ? '<div class="acts">' +
+          (w ? '<a class="watch" href="' + esc(w.url) + '" target="_blank" rel="noopener"' + (w.pkg ? ' data-pkg="' + esc(w.pkg) + '"' : '') + '>' + ICON_PLAY + 'شاهد<span class="ch">' + esc(w.label) + '</span></a>' : '') +
+          (canRemind ? '<button class="bellbtn' + (on ? ' on' : '') + '" type="button" data-remind="' + esc(m.id) + '" aria-pressed="' + (on ? 'true' : 'false') + '">' + (on ? ICON_CHECK + 'هيذكّرك ' + hhmm(remindAt(m)) : ICON_BELL + 'ذكّرني') + '</button>' : '') +
+          '</div>' : '';
         out.push('<article class="match' + (st.cls === 'live' ? ' live' : '') + '" data-id="' + esc(m.id) + '">' +
-          '<div class="m-top"><span class="comp">' + esc(m.league) + (m.channel ? '<span class="chan">' + esc(m.channel) + '</span>' : '') + '</span>' +
+          '<div class="m-top"><span class="comp">' + esc(m.league) + (m.channel ? '<span class="chan">' + esc(m.channel) + '</span>' : '') + (free ? '<span class="free">' + ICON_TV + 'بث مجاني</span>' : '') + '</span>' +
           '<span class="when ' + st.cls + '">' + (st.cls === 'live' ? '<i class="pulse"></i>' : '') + esc(st.text) + '</span></div>' +
           '<div class="team' + hCls + '"><span class="badge" style="background:hsl(' + hue(m.home.name) + ' 42% 38%)">' + esc(initials(m.home)) + '</span><span class="name">' + esc(m.home.ar || m.home.name) + '</span><span class="sc">' + (hasScore ? hs : '') + '</span></div>' +
           '<div class="team' + aCls + '"><span class="badge" style="background:hsl(' + hue(m.away.name) + ' 42% 38%)">' + esc(initials(m.away)) + '</span><span class="name">' + esc(m.away.ar || m.away.name) + '</span><span class="sc">' + (hasScore ? as : '') + '</span></div>' +
-          delayNote + '</article>');
+          delayNote + acts + '</article>');
       }
     }
     if (!groups.has(todayKey) && keys.some((k) => k > todayKey)) {
@@ -127,6 +243,7 @@
       $('#refresh').classList.remove('spin');
       setNotice(); render();
       if (state.data) liveTick();
+      syncReminders();
     }
   }
 
@@ -161,6 +278,21 @@
     setNotice(); render();
   }
 
+  // زر شاهد: جوّا تطبيق أندرويد بيفتح تطبيق الناقل لو متسطّب، وإلا بيفتح اللينك الرسمي
+  list.addEventListener('click', (e) => {
+    const a = e.target.closest ? e.target.closest('a.watch') : null;
+    if (a) {
+      const n = native();
+      if (n && n.openUrl) {
+        e.preventDefault();
+        try { n.openUrl(a.href, a.getAttribute('data-pkg') || ''); } catch (err) {}
+      }
+      return;
+    }
+    const b = e.target.closest ? e.target.closest('[data-remind]') : null;
+    if (b) { e.preventDefault(); toggleReminder(b.getAttribute('data-remind')); }
+  });
+
   $('#refresh').addEventListener('click', () => load(true));
   document.querySelectorAll('.chip').forEach((b) => b.addEventListener('click', () => {
     document.querySelectorAll('.chip').forEach((x) => { x.classList.remove('is-on'); x.setAttribute('aria-selected', 'false'); });
@@ -175,6 +307,9 @@
   todayEl.textContent = wd + ' · ' + new Intl.DateTimeFormat('ar-EG-u-nu-latn', { timeZone: 'Africa/Cairo', day: 'numeric', month: 'long', year: 'numeric' }).format(now);
 
   load(false);
+  checkReminders();
+  setInterval(checkReminders, 20000);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) checkReminders(); });
   setInterval(() => load(false), 5 * 60 * 1000);
   setInterval(liveTick, 60 * 1000);
   setInterval(() => { if (state.data) render(); }, 60 * 1000);

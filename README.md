@@ -18,7 +18,43 @@
 | ESPN scoreboard JSON (no key) | European leagues, Champions League, CAF club cups, international tournaments | Public JSON endpoints, live scores. Undocumented and can change without notice; the app shows an explicit "no data" state when a request fails. |
 | [SportStatsAPI](https://sportstatsapi.com) free plan | Egyptian Premier League (not carried by ESPN) | Non-commercial use with a visible credit link. Free plan: 100 requests/day until 31 Dec 2026, then 30/day with matches only 3 days back to 3 days ahead and no live scores. Data is up to 15 minutes old. |
 
-No broadcasting-channel data exists in either source, so the app does not show one.
+The sources carry no broadcasting data; the channel per match comes from `CHANNELS` in
+`scripts/refresh.py` (beIN for the Premier League, LaLiga, Ligue 1 and the UEFA club
+competitions; STARZPLAY for Serie A; ON Sport for the Egyptian Premier League).
+
+## Watch button
+
+Every match with a known broadcaster gets a «شاهد» button that opens the broadcaster's own
+page or app (`WATCH` in `app.js`):
+
+| Channel | Opens | Android package |
+| --- | --- | --- |
+| beIN | https://www.beinsports.com/ar-mena | ptv.bein.mena (beIN CONNECT) |
+| STARZPLAY | https://starzplay.com/ar | com.parsifal.starz |
+| أون سبورت | the match's live page on كورة بلس, else its match page, else https://www.onsportplus.com/ | — |
+
+كورة بلس (koraplus.com) is ON Sport's own digital platform: its «من نحن» says it is published by
+the United Media Services Company, ON Sport's app listing calls it «المنصة الرقمية الرائدة للشبكة»,
+and its match pages embed the live player. `scripts/refresh.py` matches each Egyptian league
+fixture to its koraplus page by team names, and stores it as `watch` on the match.
+
+A match with no known channel gets no button.
+
+## Free badge
+
+«بث مجاني» marks only competitions with a free official stream, confirmed on the rights holder's
+own site: the Egyptian Premier League (كورة بلس) and the FIFA World Cup African qualifiers
+(FIFA+). Everything else on the board is behind a paid subscription and carries no badge.
+
+## Reminder
+
+«ذكّرني» stores the match in `localStorage` and fires 15 minutes before kick-off:
+
+- web: a notification through the service worker (permission asked on the first tap); it fires
+  while the app is open, and a closed tab cannot notify without a push server.
+- Android: `MatchesNative` (ReminderBridge) sets an AlarmManager alarm, so the notification
+  arrives with the app closed. The alarm is re-armed on every app open, which also covers a
+  phone restart.
 
 ## How it is built
 

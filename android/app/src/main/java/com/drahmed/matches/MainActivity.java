@@ -44,6 +44,9 @@ public class MainActivity extends Activity {
         s.setMediaPlaybackRequiresUserGesture(true);
         s.setTextZoom(100);
 
+        // الجسر اللي الصفحة بتستخدمه للتنبيه وللينكات (شاهد)
+        web.addJavascriptInterface(new ReminderBridge(this), "MatchesNative");
+
         web.setWebViewClient(new WebViewClientCompat() {
             @Override
             public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest request) {

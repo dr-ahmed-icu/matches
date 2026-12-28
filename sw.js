@@ -1,4 +1,4 @@
-const CACHE = 'matches-shell-v1';
+const CACHE = 'matches-shell-v2';
 const DATA = 'matches-data-v1';
 const SHELL = ['./', './index.html', './styles.css', './app.js', './manifest.webmanifest',
   './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png'];
@@ -59,4 +59,14 @@ self.addEventListener('fetch', (e) => {
       }
     })());
   }
+});
+
+// التنبيه قبل الماتش: دوسة على الإشعار بترجع للتطبيق
+self.addEventListener('notificationclick', (e) => {
+  e.notification.close();
+  e.waitUntil((async () => {
+    const all = await clients.matchAll({ type: 'window', includeUncontrolled: true });
+    for (const c of all) { if ('focus' in c) return c.focus(); }
+    return clients.openWindow('./');
+  })());
 });

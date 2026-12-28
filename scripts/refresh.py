@@ -14,7 +14,7 @@ Modes:
 The Egyptian league call is skipped in live mode unless a match from it is inside
 its kickoff window, which keeps the free plan's daily quota intact.
 """
-import argparse, json, os, sys, time, urllib.request, urllib.error, datetime, hashlib, pathlib
+import argparse, json, os, re, sys, time, urllib.request, urllib.error, datetime, hashlib, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -172,6 +172,77 @@ def arabic(name, names):
     return names.get(name.strip()) or name
 
 
+# ---------- كورة بلس: صفحة الماتش على منصة أون سبورت ----------
+# كورة بلس هي المنصة الرقمية لشبكة أون سبورت (صفحة التطبيق الرسمية على جوجل بلاي بتقولها،
+# وصفحة «من نحن» بتقول إنها تصدر عن المتحدة للخدمات الإعلامية). صفحة كل ماتش عندها لينك
+# فيه اسم الفريقين، فبنطابق الأسماء العربية على اللينك بدل ما نخمّن.
+KORA = "https://koraplus.com/"
+DIACRITICS = re.compile("[\u064B-\u0652\u0670\u0640]")
+
+
+def get_text(url, tries=2):
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                return r.read().decode("utf-8", "ignore")
+        except Exception:
+            if i == tries - 1:
+                return ""
+    return ""
+
+
+def norm_ar(s):
+    s = DIACRITICS.sub("", s or "")
+    for a, b in (("أ", "ا"), ("إ", "ا"), ("آ", "ا"), ("ى", "ي"), ("ة", "ه"), ("ؤ", "و"), ("ئ", "ي")):
+        s = s.replace(a, b)
+    return re.sub(r"[^\u0600-\u06FFA-Za-z0-9]+", "", s)
+
+
+def kora_pages():
+    """لينكات كورة بلس اللي على الصفحة الرئيسية: صفحة كل ماتش + صفحات «بث مباشر»."""
+    html = get_text(KORA)
+    if not html:
+        return []
+    out = []
+    for path in set(re.findall(r'href="(/(?:matchdetails|article)/[^"]+)"', html)):
+        parts = path.split("/")
+        if len(parts) < 3:
+            continue
+        kind = parts[1]
+        aid = int(parts[2]) if parts[2].isdigit() else 0
+        slug = parts[-1]
+        tokens = {norm_ar(t) for t in slug.split("-") if t}
+        out.append(("https://koraplus.com" + path, norm_ar(slug), tokens, kind, aid))
+    return out
+
+
+def find_kora_page(pages, m):
+    """صفحة البث المباشر للماتش لو موجودة، وإلا صفحة الماتش، وإلا فاضي."""
+    h = norm_ar(m["home"].get("ar") or m["home"]["name"])
+    a = norm_ar(m["away"].get("ar") or m["away"]["name"])
+    if not h or not a or h == a:
+        return ""
+
+    def hit(name, slug, tokens):
+        # الأسماء القصيرة (زي «زد») بنطابقها كلمة كاملة، والطويلة كجزء من اللينك
+        return name in tokens if len(name) < 4 else name in slug
+
+    best = None
+    for url, slug, tokens, kind, aid in pages:
+        if kind != "article" or "بثمباشر" not in slug:
+            continue
+        if hit(h, slug, tokens) and hit(a, slug, tokens):
+            if best is None or aid > best[0]:
+                best = (aid, url)
+    if best:
+        return best[1]
+    for url, slug, tokens, kind, aid in pages:
+        if kind == "matchdetails" and hit(h, slug, tokens) and hit(a, slug, tokens):
+            return url
+    return ""
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--mode", choices=["schedule", "live"], default="schedule")
@@ -248,6 +319,15 @@ def main():
         # sportstatsapi is up to 15 minutes behind; ESPN is live
         m["delay"] = 15 if m["src"] == "ssa" else 0
         m["channel"] = CHANNELS.get(m["league"])
+
+    # الدوري المصري: لينك صفحة الماتش على كورة بلس، لو اللينك موجود واسم الفريقين متطابقين
+    egypt = [m for m in matches if m.get("league") == "الدوري المصري"]
+    if egypt:
+        pages = kora_pages()
+        for m in egypt:
+            url = find_kora_page(pages, m)
+            if url:
+                m["watch"] = url
 
     matches.sort(key=lambda m: (m.get("kickoff") or "", m.get("id") or ""))
     first_day = (matches[0]["kickoff"][:10] if matches else today.isoformat())

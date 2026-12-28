@@ -72,3 +72,16 @@ main{padding:6px 14px 28px;max-width:600px;margin:0 auto}
 @media (min-width:640px){ .top{padding-inline:max(18px,calc((100vw - 600px)/2))} }
 
 .daynote{font-size:12.5px;color:#6b7a72;background:#efe9d9;border-radius:12px;padding:10px 14px;margin:14px 0 4px;text-align:center}
+
+/* ---------- زر شاهد + التنبيه ---------- */
+.free{font-size:10.5px;font-weight:800;color:#6a5410;background:#fdf3d7;border:1px solid #efdfa8;border-radius:6px;padding:1px 6px;display:inline-flex;align-items:center;gap:4px}
+.free svg{width:11px;height:11px;flex:0 0 11px}
+.acts{display:flex;gap:8px;margin-top:9px;padding-top:9px;border-top:1px dashed #ebe3d1;align-items:stretch}
+.watch{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;background:var(--green);color:#f6f2e6;border:0;border-radius:12px;padding:9px 12px;font:inherit;font-size:14px;font-weight:800;text-decoration:none;box-shadow:0 2px 0 #052a21}
+.watch:active{background:var(--green2)}
+.watch svg{width:16px;height:16px;fill:var(--gold);flex:0 0 16px}
+.watch .ch{font-size:11px;font-weight:600;color:#a9c8ba}
+.bellbtn{display:flex;align-items:center;gap:7px;background:#fffdf7;border:1px solid var(--line);color:var(--muted);border-radius:12px;padding:9px 12px;font:inherit;font-size:12.5px;font-weight:700;flex:0 0 auto;cursor:pointer}
+.bellbtn svg{width:15px;height:15px;fill:currentColor;flex:0 0 15px}
+.bellbtn.on{background:#e7f2ec;border-color:#cbe2d6;color:#0c5c43}
+@media (max-width:360px){ .watch .ch{display:none} }

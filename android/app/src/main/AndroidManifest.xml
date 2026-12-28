@@ -5,6 +5,9 @@
          the app still opens with the radio off -->
     <uses-permission android:name="android.permission.INTERNET" />
 
+    <!-- التنبيه قبل الماتش: إشعار محلي (أندرويد 13+ بيطلب الإذن من المستخدم) -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
     <application
         android:allowBackup="true"
         android:icon="@mipmap/ic_launcher"
@@ -24,5 +27,9 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <receiver
+            android:name=".ReminderReceiver"
+            android:exported="false" />
     </application>
 </manifest>
