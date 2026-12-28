@@ -54,12 +54,12 @@
     'الدوري المصري': { via: 'كورة بلس' },
     'تصفيات كأس العالم - أفريقيا': { via: 'FIFA+', url: 'https://www.plus.fifa.com/' },
   };
-  const ON_SPORT = 'https://www.onsportplus.com/';
+  // بديل الدوري المصري لو مفيش صفحة ماتش: كورة بلس (موقع أون سبورت مش شغال)
 
   function watchFor(m) {
     if (m.league === 'تصفيات كأس العالم - أفريقيا') return { label: 'FIFA+', url: FREE[m.league].url, pkg: '' };
-    // الدوري المصري: صفحة الماتش على كورة بلس لو الرفريش لقاها، وإلا صفحة أون سبورت الرسمية
-    if (m.league === 'الدوري المصري') return { label: 'كورة بلس', url: m.watch || ON_SPORT, pkg: '' };
+    // الدوري المصري: صفحة البث المباشر على كورة بلس، وإلا صفحة الماتش، وإلا الصفحة الرئيسية
+    if (m.league === 'الدوري المصري') return { label: 'كورة بلس', url: m.watch || 'https://koraplus.com/', pkg: '' };
     const c = WATCH[m.channel];
     return c ? { label: c.label, url: c.url, pkg: c.pkg } : null;
   }
