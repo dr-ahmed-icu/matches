@@ -31,20 +31,22 @@ page or app (`WATCH` in `app.js`):
 | --- | --- | --- |
 | beIN | https://www.beinsports.com/ar-mena | ptv.bein.mena (beIN CONNECT) |
 | STARZPLAY | https://starzplay.com/ar | com.parsifal.starz |
-| أون سبورت | the match's live page on كورة بلس, else its match page, else https://koraplus.com/ | — |
+| أون سبورت | the match's live-stream page on كورة بلس, and only when that page exists | — |
 
 كورة بلس (koraplus.com) is ON Sport's own digital platform: its «من نحن» says it is published by
 the United Media Services Company, ON Sport's app listing calls it «المنصة الرقمية الرائدة للشبكة»,
-and its match pages embed the live player. `scripts/refresh.py` matches each Egyptian league
-fixture to its koraplus page by team names, and stores it as `watch` on the match.
+and its live articles embed the player. `scripts/refresh.py` only stores `watch` for a fixture when
+it finds that fixture's live-stream article (team names in the slug) **and** the page really carries
+the Brightcove player. No live page means no button and no badge for that match: a link to a stats
+page would leave the viewer hunting for the stream.
 
 A match with no known channel gets no button.
 
 ## Free badge
 
 «بث مجاني» marks only competitions with a free official stream, confirmed on the rights holder's
-own site: the Egyptian Premier League (كورة بلس) and the FIFA World Cup African qualifiers
-(FIFA+). Everything else on the board is behind a paid subscription and carries no badge.
+own site: the Egyptian Premier League (كورة بلس, on the matches it streams) and the FIFA World
+Cup African qualifiers (FIFA+). Everything else on the board is behind a paid subscription and carries no badge.
 
 ## Reminder
 

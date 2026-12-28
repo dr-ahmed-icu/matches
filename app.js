@@ -58,8 +58,9 @@
 
   function watchFor(m) {
     if (m.league === 'تصفيات كأس العالم - أفريقيا') return { label: 'FIFA+', url: FREE[m.league].url, pkg: '' };
-    // الدوري المصري: صفحة البث المباشر على كورة بلس، وإلا صفحة الماتش، وإلا الصفحة الرئيسية
-    if (m.league === 'الدوري المصري') return { label: 'كورة بلس', url: m.watch || 'https://koraplus.com/', pkg: '' };
+    // الدوري المصري: صفحة البث المباشر بس، اللي فيها المشغل. مفيش صفحة بث = مفيش زر،
+    // بدل ما نوديه على صفحة إحصائيات ويسيب الماتش
+    if (m.league === 'الدوري المصري') return m.watch ? { label: 'كورة بلس', url: m.watch, pkg: '' } : null;
     const c = WATCH[m.channel];
     return c ? { label: c.label, url: c.url, pkg: c.pkg } : null;
   }
@@ -181,7 +182,8 @@
         const hCls = hasScore && hs > as ? ' win' : hasScore && hs < as ? ' lose' : '';
         const aCls = hasScore && as > hs ? ' win' : hasScore && as < hs ? ' lose' : '';
         const delayNote = m.state === 'in' && m.delay ? '<div class="footnote">النتيجة متأخرة حوالي ' + m.delay + ' دقيقة</div>' : '';
-        const free = FREE[m.league];
+        // علامة «بث مجاني» على الدوري المصري بس لما يكون فيه صفحة بث فعلية
+        const free = FREE[m.league] && (m.league !== 'الدوري المصري' || m.watch) ? FREE[m.league] : null;
         const w = watchFor(m);
         const canRemind = m.state === 'pre' && remindAt(m).getTime() > Date.now();
         const on = !!reminders[m.id];
