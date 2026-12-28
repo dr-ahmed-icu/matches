@@ -54,16 +54,13 @@
     'الدوري المصري': { via: 'كورة بلس' },
     'تصفيات كأس العالم - أفريقيا': { via: 'FIFA+', url: 'https://www.plus.fifa.com/' },
   };
-  // كورة بلس مالها قسم «بث مباشر» منفصل (‎/live و /matches/live بيرجعوا 404)، فأقرب قسم
-  // فيه لينكات البث هو صفحة مباريات اليوم
-  const KORA_MATCHES = 'https://koraplus.com/matches';
 
   function watchFor(m) {
     if (m.league === 'تصفيات كأس العالم - أفريقيا') return { label: 'FIFA+', url: FREE[m.league].url, pkg: '' };
-    // الدوري المصري: صفحة البث المباشر لو موجودة، وإلا قسم مباريات كورة بلس اللي فيه لينكات البث.
-    // صفحة الإحصائيات مش وجهة، وكل ماتش مصري لازم يبقى ليه زر.
+    // الدوري المصري: صفحة البث بس، اللي فيها المشغل. مفيش صفحة بث = مفيش زر،
+    // ومفيش أي لينك لقسم أو صفحة إحصائيات
     if (m.league === 'الدوري المصري') {
-      return { label: 'كورة بلس', url: m.watch || KORA_MATCHES, pkg: '' };
+      return m.watch ? { label: 'كورة بلس', url: m.watch, pkg: '' } : null;
     }
     const c = WATCH[m.channel];
     return c ? { label: c.label, url: c.url, pkg: c.pkg } : null;
@@ -191,8 +188,12 @@
         const w = watchFor(m);
         const canRemind = m.state === 'pre' && remindAt(m).getTime() > Date.now();
         const on = !!reminders[m.id];
-        const acts = (w || canRemind) ? '<div class="acts">' +
+        // ماتش مصري من غير صفحة بث منشورة: نص صغير بدل الزر
+        const note = (m.league === 'الدوري المصري' && !m.watch)
+          ? '<span class="nostream">البث لسه مش منشور</span>' : '';
+        const acts = (w || canRemind || note) ? '<div class="acts">' +
           (w ? '<a class="watch" href="' + esc(w.url) + '" target="_blank" rel="noopener"' + (w.pkg ? ' data-pkg="' + esc(w.pkg) + '"' : '') + '>' + ICON_PLAY + 'شاهد<span class="ch">' + esc(w.label) + '</span></a>' : '') +
+          note +
           (canRemind ? '<button class="bellbtn' + (on ? ' on' : '') + '" type="button" data-remind="' + esc(m.id) + '" aria-pressed="' + (on ? 'true' : 'false') + '">' + (on ? ICON_CHECK + 'هيذكّرك ' + hhmm(remindAt(m)) : ICON_BELL + 'ذكّرني') + '</button>' : '') +
           '</div>' : '';
         out.push('<article class="match' + (st.cls === 'live' ? ' live' : '') + '" data-id="' + esc(m.id) + '">' +
