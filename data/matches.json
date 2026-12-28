@@ -1,37 +1,11 @@
 {
-"generated_at": "2026-12-28T22:26:24.668638Z",
+"generated_at": "2026-12-28T23:15:33.914501Z",
 "window": {
 "from": "2026-12-27",
 "to": "2027-01-07"
 },
-"count": 81,
+"count": 80,
 "matches": [
-{
-"id": "e401879195",
-"src": "espn",
-"league": "الدوري الإنجليزي",
-"group": "international",
-"league_id": 700,
-"home": {
-"name": "Manchester United",
-"abbr": "MAN",
-"score": "2",
-"ar": "مانشستر يونايتد"
-},
-"away": {
-"name": "Nottingham Forest",
-"abbr": "NFO",
-"score": "0",
-"ar": "نوتنجهام فورست"
-},
-"kickoff": "2026-12-27T16:30Z",
-"state": "post",
-"status_text": "FT",
-"minute": "90'+6",
-"local": false,
-"delay": 0,
-"channel": "beIN"
-},
 {
 "id": "sm9qjk",
 "src": "ssa",
