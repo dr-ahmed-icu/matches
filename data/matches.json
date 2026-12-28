@@ -1,37 +1,11 @@
 {
-"generated_at": "2026-12-28T00:10:45.188634Z",
+"generated_at": "2026-12-28T00:55:46.493422Z",
 "window": {
-"from": "2026-12-26",
-"to": "2027-01-06"
+"from": "2026-12-27",
+"to": "2027-01-07"
 },
-"count": 82,
+"count": 84,
 "matches": [
-{
-"id": "e401878732",
-"src": "espn",
-"league": "الدوري الإنجليزي",
-"group": "international",
-"league_id": 700,
-"home": {
-"name": "Newcastle United",
-"abbr": "NEW",
-"score": "1",
-"ar": "نيوكاسل يونايتد"
-},
-"away": {
-"name": "Manchester City",
-"abbr": "MNC",
-"score": "2",
-"ar": "مانشستر سيتي"
-},
-"kickoff": "2026-12-26T20:00Z",
-"state": "post",
-"status_text": "FT",
-"minute": "90'+9",
-"local": false,
-"delay": 0,
-"channel": "beIN"
-},
 {
 "id": "e401878736",
 "src": "espn",
@@ -155,9 +129,9 @@
 "ar": "الزمالك"
 },
 "kickoff": "2026-12-27T18:00:00Z",
-"state": "in",
-"status_text": "32",
-"minute": 32,
+"state": "post",
+"status_text": "FT",
+"minute": null,
 "local": true,
 "delay": 15,
 "channel": "أون سبورت"
@@ -2131,6 +2105,84 @@
 "ar": "مانشستر سيتي"
 },
 "kickoff": "2027-01-06T20:15Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": "beIN"
+},
+{
+"id": "e401874999",
+"src": "espn",
+"league": "الدوري الإيطالي",
+"group": "international",
+"league_id": 730,
+"home": {
+"name": "Sassuolo",
+"abbr": "SAS",
+"score": "0",
+"ar": "ساسولو"
+},
+"away": {
+"name": "Udinese",
+"abbr": "UDI",
+"score": "0",
+"ar": "أودينيزي"
+},
+"kickoff": "2027-01-07T17:30Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": "STARZPLAY"
+},
+{
+"id": "e401874787",
+"src": "espn",
+"league": "الدوري الإيطالي",
+"group": "international",
+"league_id": 730,
+"home": {
+"name": "Napoli",
+"abbr": "NAP",
+"score": "0",
+"ar": "نابولي"
+},
+"away": {
+"name": "Cagliari",
+"abbr": "CAG",
+"score": "0",
+"ar": "كالياري"
+},
+"kickoff": "2027-01-07T19:45Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": "STARZPLAY"
+},
+{
+"id": "e401879170",
+"src": "espn",
+"league": "الدوري الإنجليزي",
+"group": "international",
+"league_id": 700,
+"home": {
+"name": "Manchester United",
+"abbr": "MAN",
+"score": "0",
+"ar": "مانشستر يونايتد"
+},
+"away": {
+"name": "Newcastle United",
+"abbr": "NEW",
+"score": "0",
+"ar": "نيوكاسل يونايتد"
+},
+"kickoff": "2027-01-07T20:00Z",
 "state": "pre",
 "status_text": "Scheduled",
 "minute": "0",
