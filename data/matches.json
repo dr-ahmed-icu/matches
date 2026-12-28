@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-28T18:45:24.810497Z",
+"generated_at": "2026-12-28T19:28:47.065844Z",
 "window": {
 "from": "2026-12-27",
 "to": "2027-01-07"
@@ -56,7 +56,8 @@
 "minute": null,
 "local": true,
 "delay": 15,
-"channel": "أون سبورت"
+"channel": "أون سبورت",
+"watch": "https://koraplus.com/matchdetails/200901053/دوري-أورا-الشرقية-إنبي-البنك-الأهلي"
 },
 {
 "id": "e401931475",
@@ -134,7 +135,8 @@
 "minute": null,
 "local": true,
 "delay": 15,
-"channel": "أون سبورت"
+"channel": "أون سبورت",
+"watch": "https://koraplus.com/matchdetails/200901049/دوري-أورا-بيراميدز-الزمالك"
 },
 {
 "id": "e401878735",
@@ -186,7 +188,8 @@
 "minute": null,
 "local": true,
 "delay": 15,
-"channel": "أون سبورت"
+"channel": "أون سبورت",
+"watch": "https://koraplus.com/matchdetails/200901054/دوري-أورا-الجونة-غزل-المحلة"
 },
 {
 "id": "sm9qji",
@@ -212,7 +215,8 @@
 "minute": null,
 "local": true,
 "delay": 15,
-"channel": "أون سبورت"
+"channel": "أون سبورت",
+"watch": "https://koraplus.com/matchdetails/200901051/دوري-أورا-المقاولون-العرب-أبو-قير-للأسمدة"
 },
 {
 "id": "sm9qjl",
@@ -234,11 +238,12 @@
 },
 "kickoff": "2026-12-28T18:00:00Z",
 "state": "in",
-"status_text": "42",
-"minute": 42,
+"status_text": "64",
+"minute": 64,
 "local": true,
 "delay": 15,
-"channel": "أون سبورت"
+"channel": "أون سبورت",
+"watch": "https://koraplus.com/matchdetails/200901047/دوري-أورا-القناة-م-السويس-بتروجت"
 },
 {
 "id": "sm9qjn",
@@ -249,7 +254,7 @@
 "home": {
 "name": "Al Ahly",
 "abbr": "",
-"score": 0,
+"score": 2,
 "ar": "الأهلي"
 },
 "away": {
@@ -260,11 +265,12 @@
 },
 "kickoff": "2026-12-28T18:00:00Z",
 "state": "in",
-"status_text": "42",
-"minute": 42,
+"status_text": "64",
+"minute": 64,
 "local": true,
 "delay": 15,
-"channel": "أون سبورت"
+"channel": "أون سبورت",
+"watch": "https://koraplus.com/article/142253/مشاهدة-مباراة-الأهلي-والاتحاد-السكندري-في-الدوري-المصري-بث-مباشر"
 },
 {
 "id": "sm9qjm",
@@ -290,7 +296,8 @@
 "minute": null,
 "local": true,
 "delay": 15,
-"channel": "أون سبورت"
+"channel": "أون سبورت",
+"watch": "https://koraplus.com/matchdetails/200901048/دوري-أورا-وادي-دجلة-بترول-أسيوط"
 },
 {
 "id": "sm9qjo",
@@ -316,7 +323,8 @@
 "minute": null,
 "local": true,
 "delay": 15,
-"channel": "أون سبورت"
+"channel": "أون سبورت",
+"watch": "https://koraplus.com/matchdetails/200901046/دوري-أورا-طلائع-الجيش-سيراميكا-كليوباترا"
 },
 {
 "id": "sm9qjh",
@@ -342,7 +350,8 @@
 "minute": null,
 "local": true,
 "delay": 15,
-"channel": "أون سبورت"
+"channel": "أون سبورت",
+"watch": "https://koraplus.com/matchdetails/200901052/دوري-أورا-مودرن-سبورت-المصري"
 },
 {
 "id": "sm9qjj",
@@ -368,7 +377,8 @@
 "minute": null,
 "local": true,
 "delay": 15,
-"channel": "أون سبورت"
+"channel": "أون سبورت",
+"watch": "https://koraplus.com/matchdetails/200901050/دوري-أورا-زد-إف-سي-سموحة"
 },
 {
 "id": "e401879186",
