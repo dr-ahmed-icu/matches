@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-28T15:16:22.681444Z",
+"generated_at": "2026-12-28T16:10:02.939294Z",
 "window": {
 "from": "2026-12-27",
 "to": "2027-01-07"
@@ -177,13 +177,13 @@
 "away": {
 "name": "Ghazl El Mahallah",
 "abbr": "",
-"score": 0,
+"score": 1,
 "ar": "غزل المحلة"
 },
 "kickoff": "2026-12-28T15:00:00Z",
 "state": "in",
-"status_text": "17",
-"minute": 17,
+"status_text": "47",
+"minute": 47,
 "local": true,
 "delay": 15,
 "channel": "أون سبورت"
@@ -208,8 +208,8 @@
 },
 "kickoff": "2026-12-28T15:00:00Z",
 "state": "in",
-"status_text": "16",
-"minute": 16,
+"status_text": "46",
+"minute": 46,
 "local": true,
 "delay": 15,
 "channel": "أون سبورت"
