@@ -1,63 +1,11 @@
 {
-"generated_at": "2026-12-28T21:41:20.328247Z",
+"generated_at": "2026-12-28T22:26:24.668638Z",
 "window": {
 "from": "2026-12-27",
 "to": "2027-01-07"
 },
-"count": 83,
+"count": 81,
 "matches": [
-{
-"id": "e401878736",
-"src": "espn",
-"league": "الدوري الإنجليزي",
-"group": "international",
-"league_id": 700,
-"home": {
-"name": "Coventry City",
-"abbr": "COV",
-"score": "1",
-"ar": "كوفنتري سيتي"
-},
-"away": {
-"name": "Chelsea",
-"abbr": "CHE",
-"score": "3",
-"ar": "تشيلسي"
-},
-"kickoff": "2026-12-27T14:00Z",
-"state": "post",
-"status_text": "FT",
-"minute": "90'+8",
-"local": false,
-"delay": 0,
-"channel": "beIN"
-},
-{
-"id": "e401931475",
-"src": "espn",
-"league": "مباراة دولية",
-"group": "intl",
-"league_id": 3922,
-"home": {
-"name": "Saudi Arabia",
-"abbr": "KSA",
-"score": "0",
-"ar": "السعودية"
-},
-"away": {
-"name": "Qatar",
-"abbr": "QAT",
-"score": "0",
-"ar": "قطر"
-},
-"kickoff": "2026-12-27T15:00Z",
-"state": "canceled",
-"status_text": "Canceled",
-"minute": "0",
-"local": false,
-"delay": 0,
-"channel": null
-},
 {
 "id": "e401879195",
 "src": "espn",
