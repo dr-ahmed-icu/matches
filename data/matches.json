@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-29T19:50:02.758389Z",
+"generated_at": "2026-12-29T20:31:21.176983Z",
 "window": {
 "from": "2026-12-28",
 "to": "2027-01-08"
@@ -229,13 +229,13 @@
 "away": {
 "name": "Brighton & Hove Albion",
 "abbr": "BHA",
-"score": "0",
+"score": "1",
 "ar": "برايتون"
 },
 "kickoff": "2026-12-29T19:30Z",
 "state": "in",
-"status_text": "20'",
-"minute": "20",
+"status_text": "HT",
+"minute": "45'+2",
 "local": false,
 "delay": 0,
 "channel": "beIN"
@@ -255,13 +255,13 @@
 "away": {
 "name": "Leeds United",
 "abbr": "LEE",
-"score": "1",
+"score": "3",
 "ar": "ليدز يونايتد"
 },
 "kickoff": "2026-12-29T19:30Z",
 "state": "in",
-"status_text": "20'",
-"minute": "20",
+"status_text": "HT",
+"minute": "45'+4",
 "local": false,
 "delay": 0,
 "channel": "beIN"
@@ -285,9 +285,9 @@
 "ar": "مانشستر سيتي"
 },
 "kickoff": "2026-12-29T20:15Z",
-"state": "pre",
-"status_text": "Scheduled",
-"minute": "0",
+"state": "in",
+"status_text": "15'",
+"minute": "15",
 "local": false,
 "delay": 0,
 "channel": "beIN"
