@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-29T15:29:01.758525Z",
+"generated_at": "2026-12-29T16:23:47.021683Z",
 "window": {
 "from": "2026-12-28",
 "to": "2027-01-08"
@@ -119,19 +119,19 @@
 "home": {
 "name": "Wadi Degla",
 "abbr": "",
-"score": 0,
+"score": 1,
 "ar": "وادي دجلة"
 },
 "away": {
 "name": "Asyut Petroleum",
 "abbr": "",
-"score": 0,
+"score": 1,
 "ar": "بترول أسيوط"
 },
 "kickoff": "2026-12-29T15:00:00Z",
 "state": "in",
-"status_text": "28",
-"minute": 28,
+"status_text": "62",
+"minute": 62,
 "local": true,
 "delay": 15,
 "channel": "أون سبورت"
@@ -145,19 +145,19 @@
 "home": {
 "name": "El Gaish",
 "abbr": "",
-"score": 0,
+"score": 1,
 "ar": "طلائع الجيش"
 },
 "away": {
 "name": "Ceramica Cleopatra",
 "abbr": "",
-"score": 0,
+"score": 1,
 "ar": "سيراميكا كليوباترا"
 },
 "kickoff": "2026-12-29T15:00:00Z",
 "state": "in",
-"status_text": "29",
-"minute": 29,
+"status_text": "61",
+"minute": 61,
 "local": true,
 "delay": 15,
 "channel": "أون سبورت"
