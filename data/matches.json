@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-29T18:01:53.228598Z",
+"generated_at": "2026-12-29T18:48:02.361446Z",
 "window": {
 "from": "2026-12-28",
 "to": "2027-01-08"
@@ -171,19 +171,19 @@
 "home": {
 "name": "Modern Sport",
 "abbr": "",
-"score": null,
+"score": 0,
 "ar": "مودرن سبورت"
 },
 "away": {
 "name": "Al Masry",
 "abbr": "",
-"score": null,
+"score": 0,
 "ar": "المصري"
 },
 "kickoff": "2026-12-29T18:00:00Z",
-"state": "pre",
-"status_text": "NS",
-"minute": null,
+"state": "in",
+"status_text": "45",
+"minute": 45,
 "local": true,
 "delay": 15,
 "channel": "أون سبورت"
@@ -197,19 +197,19 @@
 "home": {
 "name": "ZED",
 "abbr": "",
-"score": null,
+"score": 0,
 "ar": "زد"
 },
 "away": {
 "name": "Smouha",
 "abbr": "",
-"score": null,
+"score": 0,
 "ar": "سموحة"
 },
 "kickoff": "2026-12-29T18:00:00Z",
-"state": "pre",
-"status_text": "NS",
-"minute": null,
+"state": "in",
+"status_text": "44",
+"minute": 44,
 "local": true,
 "delay": 15,
 "channel": "أون سبورت"
