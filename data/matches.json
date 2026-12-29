@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-29T18:57:21.212782Z",
+"generated_at": "2026-12-29T19:50:02.758389Z",
 "window": {
 "from": "2026-12-28",
 "to": "2027-01-08"
@@ -223,7 +223,7 @@
 "home": {
 "name": "Tottenham Hotspur",
 "abbr": "TOT",
-"score": "0",
+"score": "1",
 "ar": "توتنهام"
 },
 "away": {
@@ -233,9 +233,9 @@
 "ar": "برايتون"
 },
 "kickoff": "2026-12-29T19:30Z",
-"state": "pre",
-"status_text": "Scheduled",
-"minute": "0",
+"state": "in",
+"status_text": "20'",
+"minute": "20",
 "local": false,
 "delay": 0,
 "channel": "beIN"
@@ -255,13 +255,13 @@
 "away": {
 "name": "Leeds United",
 "abbr": "LEE",
-"score": "0",
+"score": "1",
 "ar": "ليدز يونايتد"
 },
 "kickoff": "2026-12-29T19:30Z",
-"state": "pre",
-"status_text": "Scheduled",
-"minute": "0",
+"state": "in",
+"status_text": "20'",
+"minute": "20",
 "local": false,
 "delay": 0,
 "channel": "beIN"
