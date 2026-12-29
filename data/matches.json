@@ -1,63 +1,11 @@
 {
-"generated_at": "2026-12-28T23:56:45.728151Z",
+"generated_at": "2026-12-29T01:39:51.628460Z",
 "window": {
-"from": "2026-12-27",
-"to": "2027-01-07"
+"from": "2026-12-28",
+"to": "2027-01-08"
 },
-"count": 80,
+"count": 82,
 "matches": [
-{
-"id": "sm9qjk",
-"src": "ssa",
-"league": "الدوري المصري",
-"group": "local",
-"league_id": "l2q",
-"home": {
-"name": "Pyramids",
-"abbr": "",
-"score": 1,
-"ar": "بيراميدز"
-},
-"away": {
-"name": "Zamalek",
-"abbr": "",
-"score": 0,
-"ar": "الزمالك"
-},
-"kickoff": "2026-12-27T18:00:00Z",
-"state": "post",
-"status_text": "FT",
-"minute": null,
-"local": true,
-"delay": 15,
-"channel": "أون سبورت"
-},
-{
-"id": "e401878735",
-"src": "espn",
-"league": "الدوري الإنجليزي",
-"group": "international",
-"league_id": 700,
-"home": {
-"name": "Crystal Palace",
-"abbr": "CRY",
-"score": "1",
-"ar": "كريستال بالاس"
-},
-"away": {
-"name": "Arsenal",
-"abbr": "ARS",
-"score": "1",
-"ar": "أرسنال"
-},
-"kickoff": "2026-12-27T19:00Z",
-"state": "post",
-"status_text": "FT",
-"minute": "90'+6",
-"local": false,
-"delay": 0,
-"channel": "beIN"
-},
 {
 "id": "sm9qjf",
 "src": "ssa",
@@ -129,9 +77,9 @@
 "ar": "بتروجت"
 },
 "kickoff": "2026-12-28T18:00:00Z",
-"state": "in",
-"status_text": "85",
-"minute": 85,
+"state": "post",
+"status_text": "FT",
+"minute": null,
 "local": true,
 "delay": 15,
 "channel": "أون سبورت"
@@ -145,7 +93,7 @@
 "home": {
 "name": "Al Ahly",
 "abbr": "",
-"score": 2,
+"score": 3,
 "ar": "الأهلي"
 },
 "away": {
@@ -155,9 +103,9 @@
 "ar": "الاتحاد السكندري"
 },
 "kickoff": "2026-12-28T18:00:00Z",
-"state": "in",
-"status_text": "85",
-"minute": 85,
+"state": "post",
+"status_text": "FT",
+"minute": null,
 "local": true,
 "delay": 15,
 "channel": "أون سبورت",
@@ -2080,6 +2028,110 @@
 "ar": "نيوكاسل يونايتد"
 },
 "kickoff": "2027-01-07T20:00Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": "beIN"
+},
+{
+"id": "e401932095",
+"src": "espn",
+"league": "كأس الكونفدرالية الأفريقية",
+"group": "caf",
+"league_id": 18000,
+"home": {
+"name": "Singida Black Stars",
+"abbr": "SIN",
+"score": "0",
+"ar": "Singida Black Stars"
+},
+"away": {
+"name": "Red Arrows",
+"abbr": "RED",
+"score": "0",
+"ar": "Red Arrows"
+},
+"kickoff": "2027-01-08T13:00Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": null
+},
+{
+"id": "e401932093",
+"src": "espn",
+"league": "كأس الكونفدرالية الأفريقية",
+"group": "caf",
+"league_id": 18000,
+"home": {
+"name": "Al Ahli Tripoli",
+"abbr": "AAT",
+"score": "0",
+"ar": "Al Ahli Tripoli"
+},
+"away": {
+"name": "Durban City",
+"abbr": "DUR",
+"score": "0",
+"ar": "Durban City"
+},
+"kickoff": "2027-01-08T16:00Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": null
+},
+{
+"id": "e401884691",
+"src": "espn",
+"league": "الدوري الألماني",
+"group": "international",
+"league_id": 720,
+"home": {
+"name": "Borussia Dortmund",
+"abbr": "DOR",
+"score": "0",
+"ar": "بوروسيا دورتموند"
+},
+"away": {
+"name": "Mainz",
+"abbr": "M05",
+"score": "0",
+"ar": "Mainz"
+},
+"kickoff": "2027-01-08T19:30Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": null
+},
+{
+"id": "e401882742",
+"src": "espn",
+"league": "الدوري الإسباني",
+"group": "international",
+"league_id": 740,
+"home": {
+"name": "Elche",
+"abbr": "ELC",
+"score": "0",
+"ar": "إلتشي"
+},
+"away": {
+"name": "Getafe",
+"abbr": "GET",
+"score": "0",
+"ar": "خيتافي"
+},
+"kickoff": "2027-01-08T20:00Z",
 "state": "pre",
 "status_text": "Scheduled",
 "minute": "0",
