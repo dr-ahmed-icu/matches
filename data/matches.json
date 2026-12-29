@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-29T21:20:57.900785Z",
+"generated_at": "2026-12-29T22:07:25.864598Z",
 "window": {
 "from": "2026-12-28",
 "to": "2027-01-08"
@@ -207,9 +207,9 @@
 "ar": "ليدز يونايتد"
 },
 "kickoff": "2026-12-29T19:30Z",
-"state": "in",
-"status_text": "90'+1'",
-"minute": "90'+1",
+"state": "post",
+"status_text": "FT",
+"minute": "90'+3",
 "local": false,
 "delay": 0,
 "channel": "beIN"
@@ -234,8 +234,8 @@
 },
 "kickoff": "2026-12-29T20:15Z",
 "state": "in",
-"status_text": "46'",
-"minute": "46",
+"status_text": "90'+2'",
+"minute": "90'+2",
 "local": false,
 "delay": 0,
 "channel": "beIN"
