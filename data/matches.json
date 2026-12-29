@@ -1,63 +1,11 @@
 {
-"generated_at": "2026-12-29T20:31:21.176983Z",
+"generated_at": "2026-12-29T21:20:57.900785Z",
 "window": {
 "from": "2026-12-28",
 "to": "2027-01-08"
 },
-"count": 82,
+"count": 80,
 "matches": [
-{
-"id": "sm9qjf",
-"src": "ssa",
-"league": "الدوري المصري",
-"group": "local",
-"league_id": "l2q",
-"home": {
-"name": "El Gouna",
-"abbr": "",
-"score": 0,
-"ar": "الجونة"
-},
-"away": {
-"name": "Ghazl El Mahallah",
-"abbr": "",
-"score": 1,
-"ar": "غزل المحلة"
-},
-"kickoff": "2026-12-28T15:00:00Z",
-"state": "post",
-"status_text": "FT",
-"minute": null,
-"local": true,
-"delay": 15,
-"channel": "أون سبورت"
-},
-{
-"id": "sm9qji",
-"src": "ssa",
-"league": "الدوري المصري",
-"group": "local",
-"league_id": "l2q",
-"home": {
-"name": "Arab Contractors",
-"abbr": "",
-"score": 1,
-"ar": "المقاولون العرب"
-},
-"away": {
-"name": "Abu Qir Semad",
-"abbr": "",
-"score": 0,
-"ar": "أبو قير للأسمدة"
-},
-"kickoff": "2026-12-28T15:00:00Z",
-"state": "post",
-"status_text": "FT",
-"minute": null,
-"local": true,
-"delay": 15,
-"channel": "أون سبورت"
-},
 {
 "id": "sm9qjl",
 "src": "ssa",
@@ -233,9 +181,9 @@
 "ar": "برايتون"
 },
 "kickoff": "2026-12-29T19:30Z",
-"state": "in",
-"status_text": "HT",
-"minute": "45'+2",
+"state": "post",
+"status_text": "FT",
+"minute": "90'+4",
 "local": false,
 "delay": 0,
 "channel": "beIN"
@@ -255,13 +203,13 @@
 "away": {
 "name": "Leeds United",
 "abbr": "LEE",
-"score": "3",
+"score": "5",
 "ar": "ليدز يونايتد"
 },
 "kickoff": "2026-12-29T19:30Z",
 "state": "in",
-"status_text": "HT",
-"minute": "45'+4",
+"status_text": "90'+1'",
+"minute": "90'+1",
 "local": false,
 "delay": 0,
 "channel": "beIN"
@@ -286,8 +234,8 @@
 },
 "kickoff": "2026-12-29T20:15Z",
 "state": "in",
-"status_text": "15'",
-"minute": "15",
+"status_text": "46'",
+"minute": "46",
 "local": false,
 "delay": 0,
 "channel": "beIN"
