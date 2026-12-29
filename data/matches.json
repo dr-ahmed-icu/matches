@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-29T16:23:47.021683Z",
+"generated_at": "2026-12-29T17:17:47.978175Z",
 "window": {
 "from": "2026-12-28",
 "to": "2027-01-08"
@@ -129,9 +129,9 @@
 "ar": "بترول أسيوط"
 },
 "kickoff": "2026-12-29T15:00:00Z",
-"state": "in",
-"status_text": "62",
-"minute": 62,
+"state": "post",
+"status_text": "FT",
+"minute": null,
 "local": true,
 "delay": 15,
 "channel": "أون سبورت"
@@ -155,9 +155,9 @@
 "ar": "سيراميكا كليوباترا"
 },
 "kickoff": "2026-12-29T15:00:00Z",
-"state": "in",
-"status_text": "61",
-"minute": 61,
+"state": "post",
+"status_text": "FT",
+"minute": null,
 "local": true,
 "delay": 15,
 "channel": "أون سبورت"
