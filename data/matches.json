@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-30T18:50:38.131535Z",
+"generated_at": "2026-12-30T19:45:18.060763Z",
 "window": {
 "from": "2026-12-29",
 "to": "2027-01-09"
@@ -203,13 +203,13 @@
 "away": {
 "name": "Brentford",
 "abbr": "BRE",
-"score": "0",
+"score": "1",
 "ar": "برينتفورد"
 },
 "kickoff": "2026-12-30T19:30Z",
-"state": "pre",
-"status_text": "Scheduled",
-"minute": "0",
+"state": "in",
+"status_text": "15'",
+"minute": "15",
 "local": false,
 "delay": 0,
 "channel": "beIN"
@@ -223,7 +223,7 @@
 "home": {
 "name": "Newcastle United",
 "abbr": "NEW",
-"score": "0",
+"score": "1",
 "ar": "نيوكاسل يونايتد"
 },
 "away": {
@@ -233,9 +233,9 @@
 "ar": "نوتنجهام فورست"
 },
 "kickoff": "2026-12-30T19:30Z",
-"state": "pre",
-"status_text": "Scheduled",
-"minute": "0",
+"state": "in",
+"status_text": "15'",
+"minute": "15",
 "local": false,
 "delay": 0,
 "channel": "beIN"
@@ -249,7 +249,7 @@
 "home": {
 "name": "Manchester United",
 "abbr": "MAN",
-"score": "0",
+"score": "1",
 "ar": "مانشستر يونايتد"
 },
 "away": {
@@ -259,9 +259,9 @@
 "ar": "سندرلاند"
 },
 "kickoff": "2026-12-30T19:30Z",
-"state": "pre",
-"status_text": "Scheduled",
-"minute": "0",
+"state": "in",
+"status_text": "15'",
+"minute": "15",
 "local": false,
 "delay": 0,
 "channel": "beIN"
@@ -275,7 +275,7 @@
 "home": {
 "name": "Fulham",
 "abbr": "FUL",
-"score": "0",
+"score": "1",
 "ar": "فولهام"
 },
 "away": {
@@ -285,9 +285,9 @@
 "ar": "أرسنال"
 },
 "kickoff": "2026-12-30T19:30Z",
-"state": "pre",
-"status_text": "Scheduled",
-"minute": "0",
+"state": "in",
+"status_text": "15'",
+"minute": "15",
 "local": false,
 "delay": 0,
 "channel": "beIN"
@@ -311,9 +311,9 @@
 "ar": "بورنموث"
 },
 "kickoff": "2026-12-30T19:30Z",
-"state": "pre",
-"status_text": "Scheduled",
-"minute": "0",
+"state": "in",
+"status_text": "15'",
+"minute": "15",
 "local": false,
 "delay": 0,
 "channel": "beIN"
