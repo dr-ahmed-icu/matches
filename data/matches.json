@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-30T21:15:00.791460Z",
+"generated_at": "2026-12-30T21:59:31.863331Z",
 "window": {
 "from": "2026-12-29",
 "to": "2027-01-09"
@@ -151,13 +151,13 @@
 "away": {
 "name": "Brentford",
 "abbr": "BRE",
-"score": "2",
+"score": "3",
 "ar": "برينتفورد"
 },
 "kickoff": "2026-12-30T19:30Z",
-"state": "in",
-"status_text": "85'",
-"minute": "85",
+"state": "post",
+"status_text": "FT",
+"minute": "90'+5",
 "local": false,
 "delay": 0,
 "channel": "beIN"
@@ -181,9 +181,9 @@
 "ar": "نوتنجهام فورست"
 },
 "kickoff": "2026-12-30T19:30Z",
-"state": "in",
-"status_text": "86'",
-"minute": "86",
+"state": "post",
+"status_text": "FT",
+"minute": "90'+7",
 "local": false,
 "delay": 0,
 "channel": "beIN"
@@ -207,9 +207,9 @@
 "ar": "سندرلاند"
 },
 "kickoff": "2026-12-30T19:30Z",
-"state": "in",
-"status_text": "86'",
-"minute": "86",
+"state": "post",
+"status_text": "FT",
+"minute": "90'+3",
 "local": false,
 "delay": 0,
 "channel": "beIN"
@@ -233,9 +233,9 @@
 "ar": "أرسنال"
 },
 "kickoff": "2026-12-30T19:30Z",
-"state": "in",
-"status_text": "87'",
-"minute": "87",
+"state": "post",
+"status_text": "FT",
+"minute": "90'+4",
 "local": false,
 "delay": 0,
 "channel": "beIN"
@@ -255,13 +255,13 @@
 "away": {
 "name": "AFC Bournemouth",
 "abbr": "BOU",
-"score": "1",
+"score": "2",
 "ar": "بورنموث"
 },
 "kickoff": "2026-12-30T19:30Z",
-"state": "in",
-"status_text": "82'",
-"minute": "82",
+"state": "post",
+"status_text": "FT",
+"minute": "90'+6",
 "local": false,
 "delay": 0,
 "channel": "beIN"
@@ -281,13 +281,13 @@
 "away": {
 "name": "Chelsea",
 "abbr": "CHE",
-"score": "1",
+"score": "4",
 "ar": "تشيلسي"
 },
 "kickoff": "2026-12-30T20:15Z",
 "state": "in",
-"status_text": "HT",
-"minute": "45'+2",
+"status_text": "87'",
+"minute": "87",
 "local": false,
 "delay": 0,
 "channel": "beIN"
@@ -307,13 +307,13 @@
 "away": {
 "name": "Liverpool",
 "abbr": "LIV",
-"score": "1",
+"score": "3",
 "ar": "ليفربول"
 },
 "kickoff": "2026-12-30T20:15Z",
 "state": "in",
-"status_text": "HT",
-"minute": "45'+9",
+"status_text": "79'",
+"minute": "79",
 "local": false,
 "delay": 0,
 "channel": "beIN"
