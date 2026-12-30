@@ -1,10 +1,10 @@
 {
-"generated_at": "2026-12-30T00:51:00.281844Z",
+"generated_at": "2026-12-30T00:52:34.030698Z",
 "window": {
 "from": "2026-12-29",
-"to": "2027-01-08"
+"to": "2027-01-09"
 },
-"count": 78,
+"count": 91,
 "matches": [
 {
 "id": "sm9qjm",
@@ -77,9 +77,9 @@
 "ar": "المصري"
 },
 "kickoff": "2026-12-29T18:00:00Z",
-"state": "in",
-"status_text": "45",
-"minute": 45,
+"state": "post",
+"status_text": "FT",
+"minute": null,
 "local": true,
 "delay": 15,
 "channel": "أون سبورت"
@@ -93,7 +93,7 @@
 "home": {
 "name": "ZED",
 "abbr": "",
-"score": 0,
+"score": 1,
 "ar": "زد"
 },
 "away": {
@@ -103,9 +103,9 @@
 "ar": "سموحة"
 },
 "kickoff": "2026-12-29T18:00:00Z",
-"state": "in",
-"status_text": "44",
-"minute": 44,
+"state": "post",
+"status_text": "FT",
+"minute": null,
 "local": true,
 "delay": 15,
 "channel": "أون سبورت"
@@ -2033,6 +2033,344 @@
 "local": false,
 "delay": 0,
 "channel": "beIN"
+},
+{
+"id": "e401882744",
+"src": "espn",
+"league": "الدوري الإسباني",
+"group": "international",
+"league_id": 740,
+"home": {
+"name": "Atlético Madrid",
+"abbr": "ATM",
+"score": "0",
+"ar": "أتلتيكو مدريد"
+},
+"away": {
+"name": "Racing Santander",
+"abbr": "RAC",
+"score": "0",
+"ar": "راسينج سانتاندير"
+},
+"kickoff": "2027-01-09T13:00Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": "beIN"
+},
+{
+"id": "e401874794",
+"src": "espn",
+"league": "الدوري الإيطالي",
+"group": "international",
+"league_id": 730,
+"home": {
+"name": "Monza",
+"abbr": "MON",
+"score": "0",
+"ar": "مونزا"
+},
+"away": {
+"name": "Frosinone",
+"abbr": "FRO",
+"score": "0",
+"ar": "فروزينوني"
+},
+"kickoff": "2027-01-09T14:00Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": "STARZPLAY"
+},
+{
+"id": "e401884683",
+"src": "espn",
+"league": "الدوري الألماني",
+"group": "international",
+"league_id": 720,
+"home": {
+"name": "SC Paderborn 07",
+"abbr": "SCP",
+"score": "0",
+"ar": "SC Paderborn 07"
+},
+"away": {
+"name": "RB Leipzig",
+"abbr": "RBL",
+"score": "0",
+"ar": "لايبزيج"
+},
+"kickoff": "2027-01-09T14:30Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": null
+},
+{
+"id": "e401884685",
+"src": "espn",
+"league": "الدوري الألماني",
+"group": "international",
+"league_id": 720,
+"home": {
+"name": "FC Cologne",
+"abbr": "KOE",
+"score": "0",
+"ar": "FC Cologne"
+},
+"away": {
+"name": "SC Freiburg",
+"abbr": "SCF",
+"score": "0",
+"ar": "SC Freiburg"
+},
+"kickoff": "2027-01-09T14:30Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": null
+},
+{
+"id": "e401884688",
+"src": "espn",
+"league": "الدوري الألماني",
+"group": "international",
+"league_id": 720,
+"home": {
+"name": "Eintracht Frankfurt",
+"abbr": "SGE",
+"score": "0",
+"ar": "آينتراخت فرانكفورت"
+},
+"away": {
+"name": "Schalke 04",
+"abbr": "S04",
+"score": "0",
+"ar": "Schalke 04"
+},
+"kickoff": "2027-01-09T14:30Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": null
+},
+{
+"id": "e401884689",
+"src": "espn",
+"league": "الدوري الألماني",
+"group": "international",
+"league_id": 720,
+"home": {
+"name": "TSG Hoffenheim",
+"abbr": "TSG",
+"score": "0",
+"ar": "TSG Hoffenheim"
+},
+"away": {
+"name": "SV Elversberg",
+"abbr": "ELV",
+"score": "0",
+"ar": "SV Elversberg"
+},
+"kickoff": "2027-01-09T14:30Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": null
+},
+{
+"id": "e401884690",
+"src": "espn",
+"league": "الدوري الألماني",
+"group": "international",
+"league_id": 720,
+"home": {
+"name": "VfB Stuttgart",
+"abbr": "VFB",
+"score": "0",
+"ar": "شتوتجارت"
+},
+"away": {
+"name": "FC Augsburg",
+"abbr": "FCA",
+"score": "0",
+"ar": "FC Augsburg"
+},
+"kickoff": "2027-01-09T14:30Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": null
+},
+{
+"id": "e401882743",
+"src": "espn",
+"league": "الدوري الإسباني",
+"group": "international",
+"league_id": 740,
+"home": {
+"name": "Deportivo",
+"abbr": "DEP",
+"score": "0",
+"ar": "ديبورتيفو"
+},
+"away": {
+"name": "Rayo Vallecano",
+"abbr": "RAY",
+"score": "0",
+"ar": "رايو فاييكانو"
+},
+"kickoff": "2027-01-09T15:15Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": "beIN"
+},
+{
+"id": "e401875089",
+"src": "espn",
+"league": "الدوري الإيطالي",
+"group": "international",
+"league_id": 730,
+"home": {
+"name": "AS Roma",
+"abbr": "ROMA",
+"score": "0",
+"ar": "روما"
+},
+"away": {
+"name": "AC Milan",
+"abbr": "MIL",
+"score": "0",
+"ar": "ميلان"
+},
+"kickoff": "2027-01-09T17:00Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": "STARZPLAY"
+},
+{
+"id": "e401884687",
+"src": "espn",
+"league": "الدوري الألماني",
+"group": "international",
+"league_id": 720,
+"home": {
+"name": "Borussia Mönchengladbach",
+"abbr": "BMG",
+"score": "0",
+"ar": "مونشنغلادباخ"
+},
+"away": {
+"name": "Bayern Munich",
+"abbr": "MUN",
+"score": "0",
+"ar": "بايرن ميونخ"
+},
+"kickoff": "2027-01-09T17:30Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": null
+},
+{
+"id": "e401874997",
+"src": "espn",
+"league": "الدوري الإيطالي",
+"group": "international",
+"league_id": 730,
+"home": {
+"name": "Bologna",
+"abbr": "BOL",
+"score": "0",
+"ar": "بولونيا"
+},
+"away": {
+"name": "Genoa",
+"abbr": "GEN",
+"score": "0",
+"ar": "جنوى"
+},
+"kickoff": "2027-01-09T19:45Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": "STARZPLAY"
+},
+{
+"id": "e401882739",
+"src": "espn",
+"league": "الدوري الإسباني",
+"group": "international",
+"league_id": 740,
+"home": {
+"name": "Real Madrid",
+"abbr": "RMA",
+"score": "0",
+"ar": "ريال مدريد"
+},
+"away": {
+"name": "Levante",
+"abbr": "LEV",
+"score": "0",
+"ar": "ليفانتي"
+},
+"kickoff": "2027-01-09T20:00Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": "beIN"
+},
+{
+"id": "e401943601",
+"src": "espn",
+"league": "مباراة دولية",
+"group": "intl",
+"league_id": 3922,
+"home": {
+"name": "Oman",
+"abbr": "OMA",
+"score": "0",
+"ar": "Oman"
+},
+"away": {
+"name": "Jordan",
+"abbr": "JOR",
+"score": "0",
+"ar": "الأردن"
+},
+"kickoff": "2027-01-09T20:00Z",
+"state": "pre",
+"status_text": "TBD",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": null
 }
 ]
 }
