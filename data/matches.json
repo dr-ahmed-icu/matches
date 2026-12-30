@@ -1,63 +1,11 @@
 {
-"generated_at": "2026-12-29T23:56:08.591754Z",
+"generated_at": "2026-12-30T00:51:00.281844Z",
 "window": {
-"from": "2026-12-28",
+"from": "2026-12-29",
 "to": "2027-01-08"
 },
-"count": 80,
+"count": 78,
 "matches": [
-{
-"id": "sm9qjl",
-"src": "ssa",
-"league": "الدوري المصري",
-"group": "local",
-"league_id": "l2q",
-"home": {
-"name": "Al Qanah",
-"abbr": "",
-"score": 0,
-"ar": "القناة"
-},
-"away": {
-"name": "Petrojet",
-"abbr": "",
-"score": 0,
-"ar": "بتروجت"
-},
-"kickoff": "2026-12-28T18:00:00Z",
-"state": "post",
-"status_text": "FT",
-"minute": null,
-"local": true,
-"delay": 15,
-"channel": "أون سبورت"
-},
-{
-"id": "sm9qjn",
-"src": "ssa",
-"league": "الدوري المصري",
-"group": "local",
-"league_id": "l2q",
-"home": {
-"name": "Al Ahly",
-"abbr": "",
-"score": 3,
-"ar": "الأهلي"
-},
-"away": {
-"name": "Al Ittihad",
-"abbr": "",
-"score": 0,
-"ar": "الاتحاد السكندري"
-},
-"kickoff": "2026-12-28T18:00:00Z",
-"state": "post",
-"status_text": "FT",
-"minute": null,
-"local": true,
-"delay": 15,
-"channel": "أون سبورت"
-},
 {
 "id": "sm9qjm",
 "src": "ssa",
