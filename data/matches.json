@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-30T19:45:18.060763Z",
+"generated_at": "2026-12-30T20:28:45.846653Z",
 "window": {
 "from": "2026-12-29",
 "to": "2027-01-09"
@@ -197,19 +197,19 @@
 "home": {
 "name": "Coventry City",
 "abbr": "COV",
-"score": "0",
+"score": "1",
 "ar": "كوفنتري سيتي"
 },
 "away": {
 "name": "Brentford",
 "abbr": "BRE",
-"score": "1",
+"score": "2",
 "ar": "برينتفورد"
 },
 "kickoff": "2026-12-30T19:30Z",
 "state": "in",
-"status_text": "15'",
-"minute": "15",
+"status_text": "HT",
+"minute": "45'+5",
 "local": false,
 "delay": 0,
 "channel": "beIN"
@@ -223,7 +223,7 @@
 "home": {
 "name": "Newcastle United",
 "abbr": "NEW",
-"score": "1",
+"score": "2",
 "ar": "نيوكاسل يونايتد"
 },
 "away": {
@@ -234,8 +234,8 @@
 },
 "kickoff": "2026-12-30T19:30Z",
 "state": "in",
-"status_text": "15'",
-"minute": "15",
+"status_text": "HT",
+"minute": "45'+4",
 "local": false,
 "delay": 0,
 "channel": "beIN"
@@ -260,8 +260,8 @@
 },
 "kickoff": "2026-12-30T19:30Z",
 "state": "in",
-"status_text": "15'",
-"minute": "15",
+"status_text": "HT",
+"minute": "45'+3",
 "local": false,
 "delay": 0,
 "channel": "beIN"
@@ -281,13 +281,13 @@
 "away": {
 "name": "Arsenal",
 "abbr": "ARS",
-"score": "0",
+"score": "2",
 "ar": "أرسنال"
 },
 "kickoff": "2026-12-30T19:30Z",
 "state": "in",
-"status_text": "15'",
-"minute": "15",
+"status_text": "HT",
+"minute": "45'+2",
 "local": false,
 "delay": 0,
 "channel": "beIN"
@@ -312,8 +312,8 @@
 },
 "kickoff": "2026-12-30T19:30Z",
 "state": "in",
-"status_text": "15'",
-"minute": "15",
+"status_text": "HT",
+"minute": "45'+8",
 "local": false,
 "delay": 0,
 "channel": "beIN"
@@ -337,9 +337,9 @@
 "ar": "تشيلسي"
 },
 "kickoff": "2026-12-30T20:15Z",
-"state": "pre",
-"status_text": "Scheduled",
-"minute": "0",
+"state": "in",
+"status_text": "14'",
+"minute": "14",
 "local": false,
 "delay": 0,
 "channel": "beIN"
@@ -363,9 +363,9 @@
 "ar": "ليفربول"
 },
 "kickoff": "2026-12-30T20:15Z",
-"state": "pre",
-"status_text": "Scheduled",
-"minute": "0",
+"state": "in",
+"status_text": "12'",
+"minute": "12",
 "local": false,
 "delay": 0,
 "channel": "beIN"
