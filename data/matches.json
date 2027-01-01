@@ -1,5 +1,5 @@
 {
-"generated_at": "2027-01-01T21:54:51.419843Z",
+"generated_at": "2027-01-01T22:30:29.904059Z",
 "window": {
 "from": "2027-01-01",
 "to": "2027-01-11"
@@ -25,8 +25,8 @@
 "ar": "إيفرتون"
 },
 "kickoff": "2027-01-01T20:00Z",
-"state": "in",
-"status_text": "90'+4'",
+"state": "post",
+"status_text": "FT",
 "minute": "90'+4",
 "local": false,
 "delay": 0,
