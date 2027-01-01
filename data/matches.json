@@ -1,5 +1,5 @@
 {
-"generated_at": "2027-01-01T19:59:09.509849Z",
+"generated_at": "2027-01-01T20:38:31.707751Z",
 "window": {
 "from": "2027-01-01",
 "to": "2027-01-11"
@@ -15,7 +15,7 @@
 "home": {
 "name": "Leeds United",
 "abbr": "LEE",
-"score": "0",
+"score": "2",
 "ar": "ليدز يونايتد"
 },
 "away": {
@@ -25,9 +25,9 @@
 "ar": "إيفرتون"
 },
 "kickoff": "2027-01-01T20:00Z",
-"state": "pre",
-"status_text": "Scheduled",
-"minute": "0",
+"state": "in",
+"status_text": "38'",
+"minute": "38",
 "local": false,
 "delay": 0,
 "channel": "beIN"
