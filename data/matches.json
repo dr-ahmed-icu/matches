@@ -1,5 +1,5 @@
 {
-"generated_at": "2027-01-01T21:17:06.253605Z",
+"generated_at": "2027-01-01T21:54:51.419843Z",
 "window": {
 "from": "2027-01-01",
 "to": "2027-01-11"
@@ -21,13 +21,13 @@
 "away": {
 "name": "Everton",
 "abbr": "EVE",
-"score": "0",
+"score": "1",
 "ar": "إيفرتون"
 },
 "kickoff": "2027-01-01T20:00Z",
 "state": "in",
-"status_text": "56'",
-"minute": "56",
+"status_text": "90'+4'",
+"minute": "90'+4",
 "local": false,
 "delay": 0,
 "channel": "beIN"
