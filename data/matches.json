@@ -1,193 +1,11 @@
 {
-"generated_at": "2027-01-01T00:00:03.486344Z",
+"generated_at": "2027-01-01T00:54:54.031501Z",
 "window": {
-"from": "2026-12-30",
-"to": "2027-01-10"
+"from": "2027-01-01",
+"to": "2027-01-11"
 },
-"count": 105,
+"count": 104,
 "matches": [
-{
-"id": "e401878730",
-"src": "espn",
-"league": "الدوري الإنجليزي",
-"group": "international",
-"league_id": 700,
-"home": {
-"name": "Coventry City",
-"abbr": "COV",
-"score": "1",
-"ar": "كوفنتري سيتي"
-},
-"away": {
-"name": "Brentford",
-"abbr": "BRE",
-"score": "3",
-"ar": "برينتفورد"
-},
-"kickoff": "2026-12-30T19:30Z",
-"state": "post",
-"status_text": "FT",
-"minute": "90'+5",
-"local": false,
-"delay": 0,
-"channel": "beIN"
-},
-{
-"id": "e401879187",
-"src": "espn",
-"league": "الدوري الإنجليزي",
-"group": "international",
-"league_id": 700,
-"home": {
-"name": "Newcastle United",
-"abbr": "NEW",
-"score": "2",
-"ar": "نيوكاسل يونايتد"
-},
-"away": {
-"name": "Nottingham Forest",
-"abbr": "NFO",
-"score": "2",
-"ar": "نوتنجهام فورست"
-},
-"kickoff": "2026-12-30T19:30Z",
-"state": "post",
-"status_text": "FT",
-"minute": "90'+7",
-"local": false,
-"delay": 0,
-"channel": "beIN"
-},
-{
-"id": "e401879188",
-"src": "espn",
-"league": "الدوري الإنجليزي",
-"group": "international",
-"league_id": 700,
-"home": {
-"name": "Manchester United",
-"abbr": "MAN",
-"score": "2",
-"ar": "مانشستر يونايتد"
-},
-"away": {
-"name": "Sunderland",
-"abbr": "SUN",
-"score": "0",
-"ar": "سندرلاند"
-},
-"kickoff": "2026-12-30T19:30Z",
-"state": "post",
-"status_text": "FT",
-"minute": "90'+3",
-"local": false,
-"delay": 0,
-"channel": "beIN"
-},
-{
-"id": "e401879191",
-"src": "espn",
-"league": "الدوري الإنجليزي",
-"group": "international",
-"league_id": 700,
-"home": {
-"name": "Fulham",
-"abbr": "FUL",
-"score": "1",
-"ar": "فولهام"
-},
-"away": {
-"name": "Arsenal",
-"abbr": "ARS",
-"score": "2",
-"ar": "أرسنال"
-},
-"kickoff": "2026-12-30T19:30Z",
-"state": "post",
-"status_text": "FT",
-"minute": "90'+4",
-"local": false,
-"delay": 0,
-"channel": "beIN"
-},
-{
-"id": "e401879193",
-"src": "espn",
-"league": "الدوري الإنجليزي",
-"group": "international",
-"league_id": 700,
-"home": {
-"name": "Crystal Palace",
-"abbr": "CRY",
-"score": "0",
-"ar": "كريستال بالاس"
-},
-"away": {
-"name": "AFC Bournemouth",
-"abbr": "BOU",
-"score": "2",
-"ar": "بورنموث"
-},
-"kickoff": "2026-12-30T19:30Z",
-"state": "post",
-"status_text": "FT",
-"minute": "90'+6",
-"local": false,
-"delay": 0,
-"channel": "beIN"
-},
-{
-"id": "e401879189",
-"src": "espn",
-"league": "الدوري الإنجليزي",
-"group": "international",
-"league_id": 700,
-"home": {
-"name": "Ipswich Town",
-"abbr": "IPS",
-"score": "0",
-"ar": "إبسويتش تاون"
-},
-"away": {
-"name": "Chelsea",
-"abbr": "CHE",
-"score": "4",
-"ar": "تشيلسي"
-},
-"kickoff": "2026-12-30T20:15Z",
-"state": "post",
-"status_text": "FT",
-"minute": "90'+5",
-"local": false,
-"delay": 0,
-"channel": "beIN"
-},
-{
-"id": "e401879194",
-"src": "espn",
-"league": "الدوري الإنجليزي",
-"group": "international",
-"league_id": 700,
-"home": {
-"name": "Aston Villa",
-"abbr": "AVL",
-"score": "2",
-"ar": "أستون فيلا"
-},
-"away": {
-"name": "Liverpool",
-"abbr": "LIV",
-"score": "5",
-"ar": "ليفربول"
-},
-"kickoff": "2026-12-30T20:15Z",
-"state": "post",
-"status_text": "FT",
-"minute": "90'+7",
-"local": false,
-"delay": 0,
-"channel": "beIN"
-},
 {
 "id": "e401879182",
 "src": "espn",
@@ -1201,6 +1019,84 @@
 "local": false,
 "delay": 0,
 "channel": "beIN"
+},
+{
+"id": "sm9qjp",
+"src": "ssa",
+"league": "الدوري المصري",
+"group": "local",
+"league_id": "l2q",
+"home": {
+"name": "Pyramids",
+"abbr": "",
+"score": null,
+"ar": "بيراميدز"
+},
+"away": {
+"name": "Arab Contractors",
+"abbr": "",
+"score": null,
+"ar": "المقاولون العرب"
+},
+"kickoff": "2027-01-04T15:00:00Z",
+"state": "pre",
+"status_text": "NS",
+"minute": null,
+"local": true,
+"delay": 15,
+"channel": "أون سبورت"
+},
+{
+"id": "sm9qjq",
+"src": "ssa",
+"league": "الدوري المصري",
+"group": "local",
+"league_id": "l2q",
+"home": {
+"name": "Smouha",
+"abbr": "",
+"score": null,
+"ar": "سموحة"
+},
+"away": {
+"name": "Modern Sport",
+"abbr": "",
+"score": null,
+"ar": "مودرن سبورت"
+},
+"kickoff": "2027-01-04T18:00:00Z",
+"state": "pre",
+"status_text": "NS",
+"minute": null,
+"local": true,
+"delay": 15,
+"channel": "أون سبورت"
+},
+{
+"id": "sm9qjr",
+"src": "ssa",
+"league": "الدوري المصري",
+"group": "local",
+"league_id": "l2q",
+"home": {
+"name": "Zamalek",
+"abbr": "",
+"score": null,
+"ar": "الزمالك"
+},
+"away": {
+"name": "Wadi Degla",
+"abbr": "",
+"score": null,
+"ar": "وادي دجلة"
+},
+"kickoff": "2027-01-04T18:00:00Z",
+"state": "pre",
+"status_text": "NS",
+"minute": null,
+"local": true,
+"delay": 15,
+"channel": "أون سبورت"
 },
 {
 "id": "e401882756",
@@ -2729,6 +2625,84 @@
 "ar": "برشلونة"
 },
 "kickoff": "2027-01-10T20:00Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": "beIN"
+},
+{
+"id": "e401874854",
+"src": "espn",
+"league": "الدوري الإيطالي",
+"group": "international",
+"league_id": 730,
+"home": {
+"name": "Cagliari",
+"abbr": "CAG",
+"score": "0",
+"ar": "كالياري"
+},
+"away": {
+"name": "Sassuolo",
+"abbr": "SAS",
+"score": "0",
+"ar": "ساسولو"
+},
+"kickoff": "2027-01-11T17:30Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": "STARZPLAY"
+},
+{
+"id": "e401874835",
+"src": "espn",
+"league": "الدوري الإيطالي",
+"group": "international",
+"league_id": 730,
+"home": {
+"name": "Udinese",
+"abbr": "UDI",
+"score": "0",
+"ar": "أودينيزي"
+},
+"away": {
+"name": "Napoli",
+"abbr": "NAP",
+"score": "0",
+"ar": "نابولي"
+},
+"kickoff": "2027-01-11T19:45Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": "STARZPLAY"
+},
+{
+"id": "e401882738",
+"src": "espn",
+"league": "الدوري الإسباني",
+"group": "international",
+"league_id": 740,
+"home": {
+"name": "Sevilla",
+"abbr": "SEV",
+"score": "0",
+"ar": "إشبيلية"
+},
+"away": {
+"name": "Celta Vigo",
+"abbr": "CEL",
+"score": "0",
+"ar": "سيلتا فيجو"
+},
+"kickoff": "2027-01-11T20:00Z",
 "state": "pre",
 "status_text": "Scheduled",
 "minute": "0",
