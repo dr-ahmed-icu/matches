@@ -1,5 +1,5 @@
 {
-"generated_at": "2027-01-02T11:11:38.261753Z",
+"generated_at": "2027-01-02T11:51:36.378615Z",
 "window": {
 "from": "2027-01-01",
 "to": "2027-01-12"
@@ -51,9 +51,9 @@
 "ar": "جنوى"
 },
 "kickoff": "2027-01-02T11:30Z",
-"state": "pre",
-"status_text": "Scheduled",
-"minute": "0",
+"state": "in",
+"status_text": "20'",
+"minute": "20",
 "local": false,
 "delay": 0,
 "channel": "STARZPLAY"
