@@ -1,5 +1,5 @@
 {
-"generated_at": "2027-01-02T12:38:52.074513Z",
+"generated_at": "2027-01-02T12:41:42.307556Z",
 "window": {
 "from": "2027-01-01",
 "to": "2027-01-12"
@@ -52,8 +52,8 @@
 },
 "kickoff": "2027-01-02T11:30Z",
 "state": "in",
-"status_text": "49'",
-"minute": "49",
+"status_text": "52'",
+"minute": "52",
 "local": false,
 "delay": 0,
 "channel": "STARZPLAY"
@@ -67,7 +67,7 @@
 "home": {
 "name": "Brighton & Hove Albion",
 "abbr": "BHA",
-"score": "0",
+"score": "1",
 "ar": "برايتون"
 },
 "away": {
@@ -78,8 +78,8 @@
 },
 "kickoff": "2027-01-02T12:30Z",
 "state": "in",
-"status_text": "9'",
-"minute": "9",
+"status_text": "12'",
+"minute": "12",
 "local": false,
 "delay": 0,
 "channel": "beIN"
