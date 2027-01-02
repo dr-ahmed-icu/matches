@@ -1,5 +1,5 @@
 {
-"generated_at": "2027-01-02T05:52:05.469850Z",
+"generated_at": "2027-01-02T06:46:02.718065Z",
 "window": {
 "from": "2027-01-01",
 "to": "2027-01-12"
@@ -311,8 +311,8 @@
 "ar": "الأردن"
 },
 "kickoff": "2027-01-02T15:00Z",
-"state": "pre",
-"status_text": "Scheduled",
+"state": "canceled",
+"status_text": "Canceled",
 "minute": "0",
 "local": false,
 "delay": 0,
