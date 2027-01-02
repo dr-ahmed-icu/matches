@@ -1,10 +1,10 @@
 {
-"generated_at": "2027-01-02T00:46:13.203413Z",
+"generated_at": "2027-01-02T00:51:03.762508Z",
 "window": {
 "from": "2027-01-01",
-"to": "2027-01-11"
+"to": "2027-01-12"
 },
-"count": 104,
+"count": 111,
 "matches": [
 {
 "id": "e401879182",
@@ -1125,6 +1125,32 @@
 "channel": "beIN"
 },
 {
+"id": "sm9qjs",
+"src": "ssa",
+"league": "الدوري المصري",
+"group": "local",
+"league_id": "l2q",
+"home": {
+"name": "El Gouna",
+"abbr": "",
+"score": null,
+"ar": "الجونة"
+},
+"away": {
+"name": "Al Ahly",
+"abbr": "",
+"score": null,
+"ar": "الأهلي"
+},
+"kickoff": "2027-01-05T15:00:00Z",
+"state": "pre",
+"status_text": "NS",
+"minute": null,
+"local": true,
+"delay": 15,
+"channel": "أون سبورت"
+},
+{
 "id": "e401875099",
 "src": "espn",
 "league": "الدوري الإيطالي",
@@ -1175,6 +1201,58 @@
 "local": false,
 "delay": 0,
 "channel": "STARZPLAY"
+},
+{
+"id": "sm9qjt",
+"src": "ssa",
+"league": "الدوري المصري",
+"group": "local",
+"league_id": "l2q",
+"home": {
+"name": "Ghazl El Mahallah",
+"abbr": "",
+"score": null,
+"ar": "غزل المحلة"
+},
+"away": {
+"name": "ZED",
+"abbr": "",
+"score": null,
+"ar": "زد"
+},
+"kickoff": "2027-01-05T18:00:00Z",
+"state": "pre",
+"status_text": "NS",
+"minute": null,
+"local": true,
+"delay": 15,
+"channel": "أون سبورت"
+},
+{
+"id": "sm9qju",
+"src": "ssa",
+"league": "الدوري المصري",
+"group": "local",
+"league_id": "l2q",
+"home": {
+"name": "Petrojet",
+"abbr": "",
+"score": null,
+"ar": "بتروجت"
+},
+"away": {
+"name": "Enppi",
+"abbr": "",
+"score": null,
+"ar": "إنبي"
+},
+"kickoff": "2027-01-05T18:00:00Z",
+"state": "pre",
+"status_text": "NS",
+"minute": null,
+"local": true,
+"delay": 15,
+"channel": "أون سبورت"
 },
 {
 "id": "e401879169",
@@ -2709,6 +2787,110 @@
 "local": false,
 "delay": 0,
 "channel": "beIN"
+},
+{
+"id": "e401884681",
+"src": "espn",
+"league": "الدوري الألماني",
+"group": "international",
+"league_id": 720,
+"home": {
+"name": "RB Leipzig",
+"abbr": "RBL",
+"score": "0",
+"ar": "لايبزيج"
+},
+"away": {
+"name": "VfB Stuttgart",
+"abbr": "VFB",
+"score": "0",
+"ar": "شتوتجارت"
+},
+"kickoff": "2027-01-12T17:30Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": null
+},
+{
+"id": "e401884676",
+"src": "espn",
+"league": "الدوري الألماني",
+"group": "international",
+"league_id": 720,
+"home": {
+"name": "FC Cologne",
+"abbr": "KOE",
+"score": "0",
+"ar": "FC Cologne"
+},
+"away": {
+"name": "Borussia Dortmund",
+"abbr": "DOR",
+"score": "0",
+"ar": "بوروسيا دورتموند"
+},
+"kickoff": "2027-01-12T19:30Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": null
+},
+{
+"id": "e401884678",
+"src": "espn",
+"league": "الدوري الألماني",
+"group": "international",
+"league_id": 720,
+"home": {
+"name": "Mainz",
+"abbr": "M05",
+"score": "0",
+"ar": "Mainz"
+},
+"away": {
+"name": "TSG Hoffenheim",
+"abbr": "TSG",
+"score": "0",
+"ar": "TSG Hoffenheim"
+},
+"kickoff": "2027-01-12T19:30Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": null
+},
+{
+"id": "e401884679",
+"src": "espn",
+"league": "الدوري الألماني",
+"group": "international",
+"league_id": 720,
+"home": {
+"name": "FC Augsburg",
+"abbr": "FCA",
+"score": "0",
+"ar": "FC Augsburg"
+},
+"away": {
+"name": "Borussia Mönchengladbach",
+"abbr": "BMG",
+"score": "0",
+"ar": "مونشنغلادباخ"
+},
+"kickoff": "2027-01-12T19:30Z",
+"state": "pre",
+"status_text": "Scheduled",
+"minute": "0",
+"local": false,
+"delay": 0,
+"channel": null
 }
 ]
 }
