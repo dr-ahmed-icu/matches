@@ -1,5 +1,5 @@
 {
-"generated_at": "2027-01-02T12:41:42.307556Z",
+"generated_at": "2027-01-02T13:29:37.719373Z",
 "window": {
 "from": "2027-01-01",
 "to": "2027-01-12"
@@ -51,9 +51,9 @@
 "ar": "جنوى"
 },
 "kickoff": "2027-01-02T11:30Z",
-"state": "in",
-"status_text": "52'",
-"minute": "52",
+"state": "post",
+"status_text": "FT",
+"minute": "90'+5",
 "local": false,
 "delay": 0,
 "channel": "STARZPLAY"
@@ -78,8 +78,8 @@
 },
 "kickoff": "2027-01-02T12:30Z",
 "state": "in",
-"status_text": "12'",
-"minute": "12",
+"status_text": "HT",
+"minute": "45'+2",
 "local": false,
 "delay": 0,
 "channel": "beIN"
@@ -99,13 +99,13 @@
 "away": {
 "name": "Atlético Madrid",
 "abbr": "ATM",
-"score": "0",
+"score": "1",
 "ar": "أتلتيكو مدريد"
 },
 "kickoff": "2027-01-02T13:00Z",
-"state": "pre",
-"status_text": "Scheduled",
-"minute": "0",
+"state": "in",
+"status_text": "30'",
+"minute": "30",
 "local": false,
 "delay": 0,
 "channel": "beIN"
