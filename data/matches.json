@@ -1,5 +1,5 @@
 {
-"generated_at": "2027-01-02T11:51:36.378615Z",
+"generated_at": "2027-01-02T12:38:52.074513Z",
 "window": {
 "from": "2027-01-01",
 "to": "2027-01-12"
@@ -41,19 +41,19 @@
 "home": {
 "name": "Cagliari",
 "abbr": "CAG",
-"score": "0",
+"score": "2",
 "ar": "كالياري"
 },
 "away": {
 "name": "Genoa",
 "abbr": "GEN",
-"score": "0",
+"score": "1",
 "ar": "جنوى"
 },
 "kickoff": "2027-01-02T11:30Z",
 "state": "in",
-"status_text": "20'",
-"minute": "20",
+"status_text": "49'",
+"minute": "49",
 "local": false,
 "delay": 0,
 "channel": "STARZPLAY"
@@ -77,9 +77,9 @@
 "ar": "مانشستر يونايتد"
 },
 "kickoff": "2027-01-02T12:30Z",
-"state": "pre",
-"status_text": "Scheduled",
-"minute": "0",
+"state": "in",
+"status_text": "9'",
+"minute": "9",
 "local": false,
 "delay": 0,
 "channel": "beIN"
