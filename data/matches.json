@@ -1,5 +1,5 @@
 {
-"generated_at": "2027-01-02T13:29:37.719373Z",
+"generated_at": "2027-01-02T14:12:58.857617Z",
 "window": {
 "from": "2027-01-01",
 "to": "2027-01-12"
@@ -67,19 +67,19 @@
 "home": {
 "name": "Brighton & Hove Albion",
 "abbr": "BHA",
-"score": "1",
+"score": "4",
 "ar": "برايتون"
 },
 "away": {
 "name": "Manchester United",
 "abbr": "MAN",
-"score": "0",
+"score": "2",
 "ar": "مانشستر يونايتد"
 },
 "kickoff": "2027-01-02T12:30Z",
 "state": "in",
-"status_text": "HT",
-"minute": "45'+2",
+"status_text": "85'",
+"minute": "85",
 "local": false,
 "delay": 0,
 "channel": "beIN"
@@ -93,7 +93,7 @@
 "home": {
 "name": "Rayo Vallecano",
 "abbr": "RAY",
-"score": "0",
+"score": "1",
 "ar": "رايو فاييكانو"
 },
 "away": {
@@ -104,8 +104,8 @@
 },
 "kickoff": "2027-01-02T13:00Z",
 "state": "in",
-"status_text": "30'",
-"minute": "30",
+"status_text": "53'",
+"minute": "53",
 "local": false,
 "delay": 0,
 "channel": "beIN"
@@ -119,7 +119,7 @@
 "home": {
 "name": "Fiorentina",
 "abbr": "FIO",
-"score": "0",
+"score": "1",
 "ar": "فيورنتينا"
 },
 "away": {
@@ -129,9 +129,9 @@
 "ar": "لاتسيو"
 },
 "kickoff": "2027-01-02T14:00Z",
-"state": "pre",
-"status_text": "Scheduled",
-"minute": "0",
+"state": "in",
+"status_text": "11'",
+"minute": "11",
 "local": false,
 "delay": 0,
 "channel": "STARZPLAY"
@@ -145,7 +145,7 @@
 "home": {
 "name": "Torino",
 "abbr": "TOR",
-"score": "0",
+"score": "1",
 "ar": "تورينو"
 },
 "away": {
@@ -155,9 +155,9 @@
 "ar": "فينيسيا"
 },
 "kickoff": "2027-01-02T14:00Z",
-"state": "pre",
-"status_text": "Scheduled",
-"minute": "0",
+"state": "in",
+"status_text": "11'",
+"minute": "11",
 "local": false,
 "delay": 0,
 "channel": "STARZPLAY"
