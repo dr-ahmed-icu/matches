@@ -1,5 +1,5 @@
 {
-"generated_at": "2027-01-02T14:12:58.857617Z",
+"generated_at": "2027-01-02T14:54:27.388373Z",
 "window": {
 "from": "2027-01-01",
 "to": "2027-01-12"
@@ -77,9 +77,9 @@
 "ar": "مانشستر يونايتد"
 },
 "kickoff": "2027-01-02T12:30Z",
-"state": "in",
-"status_text": "85'",
-"minute": "85",
+"state": "post",
+"status_text": "FT",
+"minute": "90'+7",
 "local": false,
 "delay": 0,
 "channel": "beIN"
@@ -99,13 +99,13 @@
 "away": {
 "name": "Atlético Madrid",
 "abbr": "ATM",
-"score": "1",
+"score": "2",
 "ar": "أتلتيكو مدريد"
 },
 "kickoff": "2027-01-02T13:00Z",
 "state": "in",
-"status_text": "53'",
-"minute": "53",
+"status_text": "90'+4'",
+"minute": "90'+4",
 "local": false,
 "delay": 0,
 "channel": "beIN"
@@ -119,19 +119,19 @@
 "home": {
 "name": "Fiorentina",
 "abbr": "FIO",
-"score": "1",
+"score": "2",
 "ar": "فيورنتينا"
 },
 "away": {
 "name": "Lazio",
 "abbr": "LAZ",
-"score": "0",
+"score": "1",
 "ar": "لاتسيو"
 },
 "kickoff": "2027-01-02T14:00Z",
 "state": "in",
-"status_text": "11'",
-"minute": "11",
+"status_text": "HT",
+"minute": "45'+3",
 "local": false,
 "delay": 0,
 "channel": "STARZPLAY"
@@ -151,13 +151,13 @@
 "away": {
 "name": "Venezia",
 "abbr": "VEN",
-"score": "0",
+"score": "1",
 "ar": "فينيسيا"
 },
 "kickoff": "2027-01-02T14:00Z",
 "state": "in",
-"status_text": "11'",
-"minute": "11",
+"status_text": "HT",
+"minute": "45'+3",
 "local": false,
 "delay": 0,
 "channel": "STARZPLAY"
